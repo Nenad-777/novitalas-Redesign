@@ -3,7 +3,7 @@ import ArticleTemplate from "@/components/ArticleTemplate";
 const unCampaign = "https://www.ungeneva.org/en/meetings-events/events/observances-special-events/2026/11/orange-world-2026";
 const who = "https://www.who.int/publications/i/item/9789240116962";
 const afghanistan = "https://www.ohchr.org/en/statements-and-speeches/2026/08/afghanistan-after-five-years-taliban-rule-un-experts-warn-against";
-const afghanistanHealth = "https://digitallibrary.un.org/record/4115984?v=pdf";
+const afghanistanHealth = "https://digitallibrary.un.org/record/4115984/files/A_HRC_61_63-EN.pdf";
 const iranUpdate = "https://www.ohchr.org/en/statements-and-speeches/2026/09/statement-sara-hossain-chair-independent-international-fact-finding";
 const iranInvestigation = "https://digitallibrary.un.org/record/4084543/files/A_HRC_58_63-EN.pdf";
 const femicides = "https://www.unwomen.org/sites/default/files/2026-11/femicides-in-2025-global-estimates-of-intimate-partner-family-member-femicides-en.pdf";
