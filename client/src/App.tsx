@@ -1,3 +1,4 @@
+import AlbanijaProtestiArticle from "./pages/AlbanijaProtestiArticle";
 import DwVucicArticle from "./pages/DwVucicArticle";
 import IceAgeStoppedArticle from "./pages/IceAgeStoppedArticle";
 import MinotaurZvjagincevArticle from "./pages/MinotaurZvjagincevArticle";
@@ -360,6 +361,7 @@ function Router() {
       <NormalizePath />
 
       <Switch>
+        <Route path="/geopolitika/albanija-studenti-traze-ostavku-edija-rame" component={AlbanijaProtestiArticle} />
         <Route path="/geopolitika/tramp-si-putin-susret-tri-sile" component={TrumpXiPutinSummitArticle} />
         <Route path="/geopolitika/donbas-za-nato-uslov-za-kraj-rata" component={DonbasNatoArticle} />
         <Route path="/geopolitika/da-li-je-na-pomolu-kraj-rata" component={KrajRataArticle} />
