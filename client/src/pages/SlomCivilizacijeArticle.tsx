@@ -19,12 +19,11 @@ export default function SlomCivilizacijeArticle() {
       sectionLabel="NAŠA PLANETA"
       title="Slom civilizacije"
       dateLabel="28. NOVEMBAR 2026."
-      authorLabel="Urednički komentar – Novi Talas"
+      authorLabel="Novi Talas"
       deck="Međunarodni dan borbe protiv nasilja nad ženama ponovo je razotkrio poražavajuću sliku čovečanstva u 21. veku."
       imageSrc="/news/slom-civilizacije.jpg"
       imageAlt="Napukla kamena skulptura žene kojoj crna tkanina prekriva usta."
       imageCredit="Umetnička ilustracija / Novi Talas (AI)"
-      imageFirst
       imageHeightClass="h-auto"
       imageObjectFit="contain"
       backHref="/nasa-planeta"
