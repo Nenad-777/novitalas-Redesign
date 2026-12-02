@@ -6,7 +6,7 @@ export default function VukoviPoMeriProslostiArticle() {
       path="/nasa-planeta/vukovi-po-meri-proslosti"
       sectionLabel="NAŠA PLANETA"
       dateLabel="2. DECEMBAR 2026."
-      title={"Vukovi po meri prošlosti"}
+      title={"Može li čovek da poništi izumiranje?"}
       deck={"Američka kompanija Colossal predstavila je dva nova mladunca sa osobinama koje pripisuje praistorijskom vuku. Izgleda da je lakše ponoviti neke od tih osobina nego obnoviti vrstu kojoj su pripadale."}
       deckBeforeImage
       imageSrc="/news/vukovi-po-meri-proslosti.webp"

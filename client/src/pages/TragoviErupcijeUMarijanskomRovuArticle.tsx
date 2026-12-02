@@ -6,7 +6,7 @@ export default function TragoviErupcijeUMarijanskomRovuArticle() {
       path="/nasa-planeta/tragovi-erupcije-u-marijanskom-rovu"
       sectionLabel="NAŠA PLANETA"
       dateLabel="2. DECEMBAR 2026."
-      title={"Tragovi erupcije u Marijanskom rovu"}
+      title={"Vulkani u najdubljem rovu sveta"}
       deck={"Robotska ronilica pronašla je najdublje dosad poznate naslage eksplozivnog vulkanizma. Kako se magma raspršila pod tolikim pritiskom, još nije razjašnjeno."}
       deckBeforeImage
       imageSrc="/news/marijanski-rov-vulkanski-tragovi.webp"

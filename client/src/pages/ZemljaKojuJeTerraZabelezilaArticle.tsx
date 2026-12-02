@@ -6,7 +6,7 @@ export default function ZemljaKojuJeTerraZabelezilaArticle() {
       path="/nasa-planeta/zemlja-koju-je-terra-zabelezila"
       sectionLabel="NAŠA PLANETA"
       dateLabel="2. DECEMBAR 2026."
-      title={"Zemlja koju je Terra zabeležila"}
+      title={"Poslednji pogled na Zemlju"}
       deck={"Posle gotovo 27 godina NASA završava naučna posmatranja satelita Terra. Njegova arhiva čuva nešto što nijedan novi satelit ne može da snimi: Zemlju kakva je bila na početku ovog veka."}
       deckBeforeImage
       imageSrc="/news/terra-poslednji-pogled.webp"

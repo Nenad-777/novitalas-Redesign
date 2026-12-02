@@ -8,7 +8,7 @@ import Footer from "@/components/Footer";
 import { useTheme } from "@/contexts/ThemeContext";
 import { HOME_ARTICLES } from "./homeArticles";
 
-export const HERO_ARTICLE = {"href":"/nasa-planeta/vukovi-po-meri-proslosti","category":"NAŠA PLANETA","title":"Vukovi po meri prošlosti","description":"Američka kompanija Colossal predstavila je dva nova mladunca sa osobinama koje pripisuje praistorijskom vuku. Izgleda da je lakše ponoviti neke od tih osobina nego obnoviti vrstu kojoj su pripadale.","imageSrc":"/news/vukovi-po-meri-proslosti.webp","imageAlt":"Savremeni vuk uz otisak fosilne lobanje."};
+export const HERO_ARTICLE = {"href":"/nasa-planeta/vukovi-po-meri-proslosti","category":"NAŠA PLANETA","title":"Može li čovek da poništi izumiranje?","description":"Američka kompanija Colossal predstavila je dva nova mladunca sa osobinama koje pripisuje praistorijskom vuku. Izgleda da je lakše ponoviti neke od tih osobina nego obnoviti vrstu kojoj su pripadale.","imageSrc":"/news/vukovi-po-meri-proslosti.webp","imageAlt":"Savremeni vuk uz otisak fosilne lobanje."};
 export const PREVIOUS_HERO_ARTICLE = {"href":"/geopolitika/evropa-pred-skupom-zimom","category":"GEOPOLITIKA","title":"Evropa pred skupom zimom","description":"Evropska komisija zasad ne očekuje nestašice. Manje zalihe, međutim, znače da bi duži hladni talas mogao da primora Uniju da kupuje više gasa upravo kada poraste potražnja.","imageSrc":"/news/europe-energy-crisis.jpg","imageAlt":"Zaleđena karta Evrope preko koje prolazi gasovod sa narandžastim plamenom."};
 
 const ARTICLES = HOME_ARTICLES;
