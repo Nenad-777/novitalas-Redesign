@@ -43,6 +43,10 @@ import {
 } from "../shared/articleMeta.js";
 
 const SITE_BASE = "https://novitalas.org";
+const ORIGINAL_ILLUSTRATION_ALTS = [
+  ["https://www.novitalas.org/og/kineska-flota-5b388e5.png", "AI generisana ilustracija kineske pomorske formacije na otvorenom moru."],
+  ["https://www.novitalas.org/og/three-leaders-df41892.png", "Urednička AI ilustracija Donalda Trampa, Si Đinpinga i Vladimira Putina iznad mape sveta, sa dugim senkama preko kontinenata."],
+] as const;
 
 /** Static pages that are always included in the sitemap regardless of article registries. */
 const STATIC_SITEMAP_ENTRIES: Array<{
@@ -137,6 +141,7 @@ function injectSEO(
     gif: "image/gif",
   };
   const ogImageMime = mimeTypes[ext] ?? "image/jpeg";
+  const originalIllustrationAlt = ORIGINAL_ILLUSTRATION_ALTS.find(([url]) => resolvedSeo.ogImage === url)?.[1];
 
   // Insert extra OG image tags for Viber/WhatsApp compatibility right after
   // the og:image tag.  These are not present in the base index.html template.
@@ -164,8 +169,12 @@ function injectSEO(
   const extraOgImageTags = [
     `    <meta property="og:image:secure_url" content="${escapeHtml(resolvedSeo.ogImage)}" />`,
     `    <meta property="og:image:type" content="${ogImageMime}" />`,
-    `    <meta property="og:image:width" content="${slomCivilizacijeImage ? 1671 : (albanijaProtestiImage || krajRataImage) ? 1536 : abuDabiImage ? 1536 : frankfurtImage ? 1536 : sestDanaImage ? 1536 : putinEvropaImage ? 1880 : pompejaImage ? 1920 : ed138Image ? 1672 : postElectionOdihrImage ? 1536 : internationalObserversImage ? 1536 : restoredFullResolutionImage ? 1672 : 1200}" />`,
-    `    <meta property="og:image:height" content="${slomCivilizacijeImage ? 941 : (albanijaProtestiImage || krajRataImage) ? 864 : abuDabiImage ? 1024 : frankfurtImage ? 864 : sestDanaImage ? 864 : putinEvropaImage ? 1160 : pompejaImage ? 1014 : ed138Image ? 941 : postElectionOdihrImage ? 1024 : internationalObserversImage ? 864 : restoredFullResolutionImage ? 941 : 630}" />`,
+    `    <meta property="og:image:width" content="${slomCivilizacijeImage ? 1671 : (albanijaProtestiImage || krajRataImage) ? 1536 : abuDabiImage ? 1536 : frankfurtImage ? 1536 : sestDanaImage ? 1536 : putinEvropaImage ? 1880 : pompejaImage ? 1920 : ed138Image ? 1672 : postElectionOdihrImage ? 1536 : internationalObserversImage ? 1536 : (restoredFullResolutionImage || originalIllustrationAlt) ? 1672 : 1200}" />`,
+    `    <meta property="og:image:height" content="${slomCivilizacijeImage ? 941 : (albanijaProtestiImage || krajRataImage) ? 864 : abuDabiImage ? 1024 : frankfurtImage ? 864 : sestDanaImage ? 864 : putinEvropaImage ? 1160 : pompejaImage ? 1014 : ed138Image ? 941 : postElectionOdihrImage ? 1024 : internationalObserversImage ? 864 : (restoredFullResolutionImage || originalIllustrationAlt) ? 941 : 630}" />`,
+    ...(originalIllustrationAlt ? [
+      `    <meta property="og:image:alt" content="${escapeHtml(originalIllustrationAlt)}" />`,
+      `    <meta name="twitter:image:alt" content="${escapeHtml(originalIllustrationAlt)}" />`,
+    ] : []),
   ].join("\n");
 
   result = result.replace(
