@@ -44,6 +44,9 @@ import {
 
 const SITE_BASE = "https://novitalas.org";
 const ORIGINAL_ILLUSTRATION_ALTS = [
+  ["https://novitalas.org/news/vukovi-po-meri-proslosti.webp","Savremeni vuk uz otisak fosilne lobanje."],
+  ["https://novitalas.org/news/marijanski-rov-vulkanski-tragovi.webp","Snop svetla robotske ronilice otkriva kamene naslage na padini rova."],
+  ["https://novitalas.org/news/terra-poslednji-pogled.webp","Mali satelit Terra iznad tamnog Zemljinog horizonta, oivičenog tankom plavom linijom atmosfere."],
   ["https://novitalas.org/news/europe-energy-crisis.jpg", "Zaleđena karta Evrope preko koje prolazi gasovod sa narandžastim plamenom."],
   ["https://www.novitalas.org/og/kineska-flota-5b388e5.png", "AI generisana ilustracija kineske pomorske formacije na otvorenom moru."],
   ["https://www.novitalas.org/og/three-leaders-df41892.png", "Urednička AI ilustracija Donalda Trampa, Si Đinpinga i Vladimira Putina iznad mape sveta, sa dugim senkama preko kontinenata."],
