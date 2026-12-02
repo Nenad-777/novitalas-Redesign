@@ -209,6 +209,16 @@ function injectSEO(
   const jsonLdScript = `  <script type="application/ld+json">\n    ${JSON.stringify(jsonLdData, null, 2).replace(/\n/g, "\n    ")}\n  </script>`;
   result = result.replace(/(<\/body>)/, `${jsonLdScript}\n  $1`);
 
+  // Video-led articles can deliberately opt out of a separate preview image.
+  if (!resolvedSeo.ogImage) {
+    result = result.replace(/<meta\s+property="og:image(?::[^"]+)?"[^>]*>\s*/g, "");
+  }
+  if (!resolvedSeo.twitterImage) {
+    result = result
+      .replace(/<meta\s+name="twitter:image(?::[^"]+)?"[^>]*>\s*/g, "")
+      .replace(/(<meta\s+name="twitter:card"\s+content=")summary_large_image(")/, "$1summary$2");
+  }
+
   return result;
 }
 
