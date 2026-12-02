@@ -8,8 +8,8 @@ import Footer from "@/components/Footer";
 import { useTheme } from "@/contexts/ThemeContext";
 import { HOME_ARTICLES } from "./homeArticles";
 
-export const HERO_ARTICLE = {"href":"/nasa-planeta/slom-civilizacije","category":"NAŠA PLANETA","title":"Slom civilizacije","description":"Međunarodni dan borbe protiv nasilja nad ženama ponovo je razotkrio poražavajuću sliku čovečanstva u 21. veku.","imageSrc":"/news/slom-civilizacije.jpg","imageAlt":"Napukla kamena skulptura žene kojoj crna tkanina prekriva usta."};
-export const PREVIOUS_HERO_ARTICLE = {"href":"/geopolitika/albanija-studenti-traze-ostavku-edija-rame","category":"GEOPOLITIKA","title":"Albanija na nogama: studenti traže ostavku Edija Rame","description":"Dan nezavisnosti Albanije obeležili su masovni antivladini protesti i sukobi demonstranata sa policijom.","imageSrc":"/news/albanija-protesti.jpg","imageAlt":"Ilustracija demonstranata naspram policijskog kordona sa štitovima."};
+export const HERO_ARTICLE = {"href":"/geopolitika/evropa-pred-skupom-zimom","category":"GEOPOLITIKA","title":"Evropa pred skupom zimom","description":"Evropska komisija zasad ne očekuje nestašice. Manje zalihe, međutim, znače da bi duži hladni talas mogao da primora Uniju da kupuje više gasa upravo kada poraste potražnja.","imageSrc":"/news/europe-energy-crisis.jpg","imageAlt":"Zaleđena karta Evrope preko koje prolazi gasovod sa narandžastim plamenom."};
+export const PREVIOUS_HERO_ARTICLE = {"href":"/nasa-planeta/slom-civilizacije","category":"NAŠA PLANETA","title":"Slom civilizacije","description":"Međunarodni dan borbe protiv nasilja nad ženama ponovo je razotkrio poražavajuću sliku čovečanstva u 21. veku.","imageSrc":"/news/slom-civilizacije.jpg","imageAlt":"Napukla kamena skulptura žene kojoj crna tkanina prekriva usta."};
 
 const ARTICLES = HOME_ARTICLES;
 function useFadeIn(){const ref=useRef<HTMLDivElement>(null);const[visible,setVisible]=useState(false);useEffect(()=>{const el=ref.current;if(!el)return;const o=new IntersectionObserver(([e])=>{if(e.isIntersecting){setVisible(true);o.unobserve(el)}},{threshold:.1});o.observe(el);return()=>o.disconnect()},[]);return{ref,visible}}

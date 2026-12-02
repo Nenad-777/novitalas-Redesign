@@ -44,6 +44,7 @@ import {
 
 const SITE_BASE = "https://novitalas.org";
 const ORIGINAL_ILLUSTRATION_ALTS = [
+  ["https://novitalas.org/news/europe-energy-crisis.jpg", "Zaleđena karta Evrope preko koje prolazi gasovod sa narandžastim plamenom."],
   ["https://www.novitalas.org/og/kineska-flota-5b388e5.png", "AI generisana ilustracija kineske pomorske formacije na otvorenom moru."],
   ["https://www.novitalas.org/og/three-leaders-df41892.png", "Urednička AI ilustracija Donalda Trampa, Si Đinpinga i Vladimira Putina iznad mape sveta, sa dugim senkama preko kontinenata."],
 ] as const;

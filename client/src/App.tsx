@@ -1,3 +1,4 @@
+import EvropaPredSkupomZimomArticle from "./pages/EvropaPredSkupomZimomArticle";
 import SlomCivilizacijeArticle from "./pages/SlomCivilizacijeArticle";
 import AlbanijaProtestiArticle from "./pages/AlbanijaProtestiArticle";
 import DwVucicArticle from "./pages/DwVucicArticle";
@@ -362,6 +363,7 @@ function Router() {
       <NormalizePath />
 
       <Switch>
+        <Route path="/geopolitika/evropa-pred-skupom-zimom" component={EvropaPredSkupomZimomArticle} />
         <Route path="/nasa-planeta/slom-civilizacije" component={SlomCivilizacijeArticle} />
         <Route path="/geopolitika/albanija-studenti-traze-ostavku-edija-rame" component={AlbanijaProtestiArticle} />
         <Route path="/geopolitika/tramp-si-putin-susret-tri-sile" component={TrumpXiPutinSummitArticle} />

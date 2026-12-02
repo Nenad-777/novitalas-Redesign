@@ -68,6 +68,7 @@ type ArticleTemplateProps = {
   imageObjectFit?: "cover" | "contain";
   imageFirst?: boolean;
   imageBeforeDeck?: boolean;
+  deckBeforeImage?: boolean;
   localVideo?: { src: string; poster: string; title: string };
   videoHero?: { youtubeId: string; title: string; credit?: string };
   paragraphs: ArticleParagraph[];
@@ -91,6 +92,7 @@ export default function ArticleTemplate({
   imageObjectFit = "cover",
   imageFirst = false,
   imageBeforeDeck = false,
+  deckBeforeImage = false,
   videoHero,
   localVideo,
   paragraphs,
@@ -127,6 +129,18 @@ export default function ArticleTemplate({
       cancelAnimationFrame(frame);
     };
   }, [embedded]);
+
+  const deckElement = deck ? (
+            <p
+              className="nt-article-deck mt-6 text-[18px] md:text-[20px] leading-[1.75]"
+              style={{
+                fontFamily: "'Lora', serif",
+                color: isDark ? "#cfcac0" : "#222",
+              }}
+            >
+              {normalizeEmDashes(deck)}
+            </p>
+          ) : null;
 
   return (
     <div
@@ -240,7 +254,9 @@ export default function ArticleTemplate({
             </p>
           ) : null}
 
-          {/* Slika odmah posle datuma, pre uvoda */}
+          {deckBeforeImage && deckElement}
+
+          {/* Glavna ilustracija */}
           {!imageFirst && imageSrc && !videoHero && !localVideo ? (
             <figure className="mt-7 mb-7">
               <div className="border overflow-hidden" style={{ borderColor: isDark ? "#2a2a2e" : "#eee", backgroundColor: isDark ? "#1a1c22" : "#f7f7f7" }}>
@@ -257,18 +273,7 @@ export default function ArticleTemplate({
             {storyButton}
           </div>
 
-          {/* Lead / deck */}
-          {deck ? (
-            <p
-              className="nt-article-deck mt-6 text-[18px] md:text-[20px] leading-[1.75]"
-              style={{
-                fontFamily: "'Lora', serif",
-                color: isDark ? "#cfcac0" : "#222",
-              }}
-            >
-              {normalizeEmDashes(deck)}
-            </p>
-          ) : null}
+          {!deckBeforeImage && deckElement}
 
           {/* Tekst */}
           <div className="mt-8">
