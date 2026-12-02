@@ -167,7 +167,7 @@ export default function ArticleTemplate({
           {/* Video hero */}
           {imageFirst && videoHero ? (
             <div className="mb-8">
-              <div className="relative w-full aspect-video overflow-hidden border" style={{ borderColor: isDark ? "#2a2a2e" : "#eee", backgroundColor: "#000" }}>
+              <div className="relative w-full aspect-video min-h-[202px] overflow-hidden border" style={{ borderColor: isDark ? "#2a2a2e" : "#eee", backgroundColor: "#000" }}>
                 <iframe
                   src={`https://www.youtube-nocookie.com/embed/${videoHero.youtubeId}?rel=0`}
                   title={videoHero.title}

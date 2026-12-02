@@ -1,3 +1,4 @@
+import trailers from "../../../shared/youtubePreviews.json";
 import ArticleTemplate from "@/components/ArticleTemplate";
 
 export default function OceNasArticle() {
@@ -9,7 +10,7 @@ export default function OceNasArticle() {
       title={"„Oče naš“: Između vere i straha"}
       deck={"Međunarodno nagrađivani debitantski dugometražni igrani film Gorana Stankovića, koji preispituje granice vere, poslušnosti i zloupotrebe autoriteta, od 3. decembra je pred domaćom bioskopskom publikom."}
       imageFirst
-      videoHero={{ youtubeId: "x0XIcJ1X4tA", title: "Oče naš: zvanični trejler", credit: "Trejler: Five Stars Film Distribution." }}
+      videoHero={{ youtubeId: trailers["/kultura/oce-nas-izmedju-vere-i-straha"].youtubeId, title: "Oče naš: zvanični trejler", credit: "Trejler: Five Stars Film Distribution." }}
       backHref="/kultura"
       backLabel="← Kultura"
       paragraphs={[
