@@ -1,3 +1,4 @@
+import { TrailerMedia } from "../components/TrailerPreview";
 import { useEffect, useMemo, useRef, useState, type ReactNode, type FormEvent } from "react";
 import { ArrowLeft, ArrowRight, ArrowUpRight, Search, X } from "lucide-react";
 import { articleSearchIndex, searchArticles, type SearchArticle } from "../../../shared/articleSearch";
@@ -99,7 +100,7 @@ function StoryCard({article}:{article:Article}){
   const [imageFailed,setImageFailed]=useState(false);
   const hasImage=Boolean(article.imageSrc)&&!imageFailed;
   return <article className="nx-story-card">
-    <a href={article.href} className={"nx-story-photo"+(!hasImage?" nx-story-typographic":"")}>{hasImage?<img src={article.imageSrc} alt={article.imageAlt||article.title} loading="lazy" onError={()=>setImageFailed(true)}/>:<span className="nx-story-placeholder"><strong>NOVI TALAS</strong><small>{sectionLabel(article)}</small></span>}</a>
+    <TrailerMedia path={article.href} className="nx-story-photo"><a href={article.href} className={"nx-story-photo"+(!hasImage?" nx-story-typographic":"")}>{hasImage?<img src={article.imageSrc} alt={article.imageAlt||article.title} loading="lazy" onError={()=>setImageFailed(true)}/>:<span className="nx-story-placeholder"><strong>NOVI TALAS</strong><small>{sectionLabel(article)}</small></span>}</a></TrailerMedia>
     <div className="nx-story-text"><LabelLink href={sectionHref(article)}>{sectionLabel(article)}</LabelLink><h3><a href={article.href}>{article.title}</a></h3><p>{article.description}</p></div>
   </article>;
 }
@@ -120,7 +121,7 @@ function IssueTeaser({issue}:{issue:Issue}){
 }
 function SectionLead({article}:{article:Article}){
   return <article className="nx-section-lead-story">
-    <a href={article.href} className="nx-section-lead-image">{article.imageSrc?<img src={article.imageSrc} alt={article.imageAlt||article.title} loading="lazy"/>:<span className="nx-section-lead-placeholder">NOVI TALAS</span>}</a>
+    <TrailerMedia path={article.href} className="nx-section-lead-image"><a href={article.href} className="nx-section-lead-image">{article.imageSrc?<img src={article.imageSrc} alt={article.imageAlt||article.title} loading="lazy"/>:<span className="nx-section-lead-placeholder">NOVI TALAS</span>}</a></TrailerMedia>
     <div className="nx-section-lead-copy"><span className="nx-eyebrow">NAJNOVIJE U RUBRICI</span><h2><a href={article.href}>{article.title}</a></h2><p>{article.description}</p><a className="nx-section-lead-open" href={article.href}>Pročitaj vest <ArrowUpRight size={16} aria-hidden="true"/></a></div>
   </article>;
 }
@@ -135,7 +136,7 @@ function Home(){
     <div className="nx-intro"><span className="nx-eyebrow">NASLOVNA</span><span className="nx-desktop-editorial-note">Glavna priča · Najnovije · Izdanja</span></div>
     <div className="nx-desktop-opening">
       <section className="nx-hero">
-        <a href={HERO.href} className="nx-hero-photo" style={{aspectRatio:"auto",height:"auto",alignSelf:"stretch",minHeight:0,background:"transparent"}}><img src={HERO.image} alt={HERO.imageAlt} style={{position:"static",height:"auto",objectFit:"contain"}} /></a>
+        <TrailerMedia path={HERO.href} className="nx-hero-photo"><a href={HERO.href} className="nx-hero-photo" style={{aspectRatio:"auto",height:"auto",alignSelf:"stretch",minHeight:0,background:"transparent"}}><img src={HERO.image} alt={HERO.imageAlt} style={{position:"static",height:"auto",objectFit:"contain"}} /></a></TrailerMedia>
         <div className="nx-hero-copy"><LabelLink href={HERO.categoryHref}>{HERO.category}</LabelLink><h1><a href={HERO.href}>{HERO.title}</a></h1><p>{HERO.deck}</p><a className="nx-read" href={HERO.href}><span><ArrowRight size={21}/></span> Pročitaj priču</a></div>
       </section>
       <aside className="nx-front-desk" aria-label="Još sa naslovne strane">
