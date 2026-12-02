@@ -32,6 +32,7 @@ export interface ArticleStaticMeta {
 }
 
 export function buildOgImageUrl(imageSrc: string): string {
+  if (!imageSrc) return "";
   if (imageSrc.startsWith("http")) return imageSrc;
   return `${SITE_BASE}${imageSrc}`;
 }
@@ -73,7 +74,7 @@ export function buildJsonLd(meta: {
     "@type": "NewsArticle",
     headline: meta.title,
     description: meta.description,
-    image: [meta.ogImage],
+    ...(meta.ogImage ? { image: [meta.ogImage] } : {}),
     publisher: {
       "@type": "Organization",
       name: "Novi Talas",
@@ -97,6 +98,7 @@ export function buildJsonLd(meta: {
 }
 
 export const articleMeta: ArticleStaticMeta[] = [
+  {"path":"/kultura/oce-nas-izmedju-vere-i-straha","title":"„Oče naš“: Između vere i straha","description":"Međunarodno nagrađivani debitantski dugometražni igrani film Gorana Stankovića, koji preispituje granice vere, poslušnosti i zloupotrebe autoriteta, od 3. decembra je pred domaćom bioskopskom publikom.","imageSrc":"","datePublished":"2026-12-02","author":"Novi Talas","section":"Kultura","keywords":"Oče naš, Goran Stanković, srpski film, Vučić Perović, Boris Isaković"},
   {"path":"/nasa-planeta/vukovi-po-meri-proslosti","title":"Može li čovek da poništi izumiranje?","description":"Američka kompanija Colossal predstavila je dva nova mladunca sa osobinama koje pripisuje praistorijskom vuku. Izgleda da je lakše ponoviti neke od tih osobina nego obnoviti vrstu kojoj su pripadale.","imageSrc":"/news/vukovi-po-meri-proslosti.webp","datePublished":"2026-12-02","author":"Novi Talas","section":"Naša planeta","keywords":"vukovi, Colossal, Aenocyon dirus, biodiverzitet"},
   {"path":"/nasa-planeta/tragovi-erupcije-u-marijanskom-rovu","title":"Vulkani u najdubljem rovu sveta","description":"Robotska ronilica pronašla je najdublje dosad poznate naslage eksplozivnog vulkanizma. Kako se magma raspršila pod tolikim pritiskom, još nije razjašnjeno.","imageSrc":"/news/marijanski-rov-vulkanski-tragovi.webp","datePublished":"2026-12-02","author":"Novi Talas","section":"Naša planeta","keywords":"Marijanski rov, vulkanizam, Pacifik, okeansko dno"},
   {"path":"/nasa-planeta/zemlja-koju-je-terra-zabelezila","title":"Poslednji pogled na Zemlju","description":"Posle gotovo 27 godina NASA završava naučna posmatranja satelita Terra. Njegova arhiva čuva nešto što nijedan novi satelit ne može da snimi: Zemlju kakva je bila na početku ovog veka.","imageSrc":"/news/terra-poslednji-pogled.webp","datePublished":"2026-12-02","author":"Novi Talas","section":"Naša planeta","keywords":"NASA, Terra, ASTER, sateliti, klima"},
