@@ -44,6 +44,7 @@ import {
 
 const SITE_BASE = "https://novitalas.org";
 const ORIGINAL_ILLUSTRATION_ALTS = [
+  ["https://novitalas.org/news/spanija-posle-izbora.png","Grafička ilustracija madridskog trga Puerta del Sol prekrivenog španskim zastavama."],
   ["https://novitalas.org/news/vukovi-po-meri-proslosti.webp","Savremeni vuk uz otisak fosilne lobanje."],
   ["https://novitalas.org/news/marijanski-rov-vulkanski-tragovi.webp","Snop svetla robotske ronilice otkriva kamene naslage na padini rova."],
   ["https://novitalas.org/news/terra-poslednji-pogled.webp","Mali satelit Terra iznad tamnog Zemljinog horizonta, oivičenog tankom plavom linijom atmosfere."],

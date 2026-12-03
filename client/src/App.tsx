@@ -1,3 +1,4 @@
+import SpanijaPosleIzboraArticle from "./pages/SpanijaPosleIzboraArticle";
 import VukoviPoMeriProslostiArticle from "./pages/VukoviPoMeriProslostiArticle";
 import TragoviErupcijeUMarijanskomRovuArticle from "./pages/TragoviErupcijeUMarijanskomRovuArticle";
 import ZemljaKojuJeTerraZabelezilaArticle from "./pages/ZemljaKojuJeTerraZabelezilaArticle";
@@ -367,6 +368,7 @@ function Router() {
       <NormalizePath />
 
       <Switch>
+        <Route path="/geopolitika/spanija-posle-izbora-hoce-li-krajnja-desnica-uci-u-vladu" component={SpanijaPosleIzboraArticle} />
         <Route path="/geopolitika/evropa-pred-skupom-zimom" component={EvropaPredSkupomZimomArticle} />
         <Route path="/nasa-planeta/vukovi-po-meri-proslosti" component={VukoviPoMeriProslostiArticle} />
         <Route path="/nasa-planeta/tragovi-erupcije-u-marijanskom-rovu" component={TragoviErupcijeUMarijanskomRovuArticle} />
