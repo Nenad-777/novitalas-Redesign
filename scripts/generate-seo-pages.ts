@@ -44,6 +44,7 @@ import {
 
 const SITE_BASE = "https://novitalas.org";
 const ORIGINAL_ILLUSTRATION_ALTS = [
+  ["https://novitalas.org/news/vise-oslonaca-studentski-pokret.png","Crvena pletena mreža na odvojenim kamenim osloncima iznad stilizovanog ušća Save u Dunav."],
   ["https://novitalas.org/news/spanija-posle-izbora.png","Grafička ilustracija madridskog trga Puerta del Sol prekrivenog španskim zastavama."],
   ["https://novitalas.org/news/vukovi-po-meri-proslosti.webp","Savremeni vuk uz otisak fosilne lobanje."],
   ["https://novitalas.org/news/marijanski-rov-vulkanski-tragovi.webp","Snop svetla robotske ronilice otkriva kamene naslage na padini rova."],

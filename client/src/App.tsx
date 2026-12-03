@@ -1,3 +1,4 @@
+import StudentskiPokretDemokratijaArticle from "./pages/StudentskiPokretDemokratijaArticle";
 import SpanijaPosleIzboraArticle from "./pages/SpanijaPosleIzboraArticle";
 import VukoviPoMeriProslostiArticle from "./pages/VukoviPoMeriProslostiArticle";
 import TragoviErupcijeUMarijanskomRovuArticle from "./pages/TragoviErupcijeUMarijanskomRovuArticle";
@@ -368,6 +369,7 @@ function Router() {
       <NormalizePath />
 
       <Switch>
+        <Route path="/srbija/studentski-pokret-pred-izazovom-demokratije" component={StudentskiPokretDemokratijaArticle} />
         <Route path="/geopolitika/spanija-posle-izbora-hoce-li-krajnja-desnica-uci-u-vladu" component={SpanijaPosleIzboraArticle} />
         <Route path="/geopolitika/evropa-pred-skupom-zimom" component={EvropaPredSkupomZimomArticle} />
         <Route path="/nasa-planeta/vukovi-po-meri-proslosti" component={VukoviPoMeriProslostiArticle} />
