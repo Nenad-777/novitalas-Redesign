@@ -1,4 +1,3 @@
-import MoskvaSporniTranskriptArticle from "./pages/MoskvaSporniTranskriptArticle";
 import NisPancevoVasingtonArticle from "./pages/NisPancevoVasingtonArticle";
 import NovaVladaDoKrajaDecembraArticle from "./pages/NovaVladaDoKrajaDecembraArticle";
 import AsteroidBenuHemijaZivotaArticle from "./pages/AsteroidBenuHemijaZivotaArticle";
@@ -373,7 +372,6 @@ function Router() {
       <NormalizePath />
 
       <Switch>
-        <Route path="/geopolitika/moskva-london-pariz-sporni-transkript" component={MoskvaSporniTranskriptArticle} />
         <Route path="/srbija/nis-rafinerija-pancevo-ofac-licenca" component={NisPancevoVasingtonArticle} />
         <Route path="/srbija/nova-vlada-do-kraja-decembra" component={NovaVladaDoKrajaDecembraArticle} />
         <Route path="/nasa-planeta/kako-je-nastao-zivot-asteroid-benu" component={AsteroidBenuHemijaZivotaArticle} />

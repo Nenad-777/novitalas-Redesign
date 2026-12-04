@@ -13,6 +13,16 @@
   ],
   "redirects": [
     {
+      "source": "/geopolitika/moskva-london-pariz-sporni-transkript",
+      "destination": "/geopolitika",
+      "permanent": false
+    },
+    {
+      "source": "/share/geopolitika/moskva-london-pariz-sporni-transkript",
+      "destination": "/geopolitika",
+      "permanent": false
+    },
+    {
       "source": "/nasa-planeta/posle-430-godina-otkrivena-tajna-sekspirovog-autorstva",
       "destination": "/kultura/posle-430-godina-otkrivena-tajna-sekspirovog-autorstva",
       "permanent": true
