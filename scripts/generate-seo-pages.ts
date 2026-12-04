@@ -43,7 +43,17 @@ import {
 } from "../shared/articleMeta.js";
 
 const SITE_BASE = "https://novitalas.org";
+const EVENING_IMAGE_DIMENSIONS: Record<string, readonly [number, number]> = {
+  "https://novitalas.org/news/sporni-transkript-moskva.png": [1672, 941],
+  "https://novitalas.org/news/pancevo-marek-slusarczyk.jpg": [1000, 666],
+  "https://novitalas.org/news/dom-narodne-skupstine.jpg": [4000, 3000],
+  "https://novitalas.org/news/benu-nasa.jpg": [1920, 1440],
+};
 const ORIGINAL_ILLUSTRATION_ALTS = [
+  ["https://novitalas.org/news/sporni-transkript-moskva.png", "Prazan papir na diplomatskom stolu između obrisa Londona, Pariza i Moskve."],
+  ["https://novitalas.org/news/pancevo-marek-slusarczyk.jpg", "Arhivski snimak Rafinerije nafte u Pančevu iz vazduha."],
+  ["https://novitalas.org/news/dom-narodne-skupstine.jpg", "Arhivska fotografija Doma Narodne skupštine u Beogradu."],
+  ["https://novitalas.org/news/benu-nasa.jpg", "Kamenčići i prašina asteroida Benu u otvorenom sakupljaču sonde OSIRIS-REx."],
   ["https://novitalas.org/news/vise-oslonaca-studentski-pokret.png","Crvena pletena mreža na odvojenim kamenim osloncima iznad stilizovanog ušća Save u Dunav."],
   ["https://novitalas.org/news/spanija-posle-izbora.png","Grafička ilustracija madridskog trga Puerta del Sol prekrivenog španskim zastavama."],
   ["https://novitalas.org/news/vukovi-po-meri-proslosti.webp","Savremeni vuk uz otisak fosilne lobanje."],
@@ -147,6 +157,7 @@ function injectSEO(
     gif: "image/gif",
   };
   const ogImageMime = mimeTypes[ext] ?? "image/jpeg";
+  const eveningImageDimensions = EVENING_IMAGE_DIMENSIONS[resolvedSeo.ogImage];
   const originalIllustrationAlt = ORIGINAL_ILLUSTRATION_ALTS.find(([url]) => resolvedSeo.ogImage === url)?.[1];
 
   // Insert extra OG image tags for Viber/WhatsApp compatibility right after
@@ -175,8 +186,8 @@ function injectSEO(
   const extraOgImageTags = [
     `    <meta property="og:image:secure_url" content="${escapeHtml(resolvedSeo.ogImage)}" />`,
     `    <meta property="og:image:type" content="${ogImageMime}" />`,
-    `    <meta property="og:image:width" content="${slomCivilizacijeImage ? 1671 : (albanijaProtestiImage || krajRataImage) ? 1536 : abuDabiImage ? 1536 : frankfurtImage ? 1536 : sestDanaImage ? 1536 : putinEvropaImage ? 1880 : pompejaImage ? 1920 : ed138Image ? 1672 : postElectionOdihrImage ? 1536 : internationalObserversImage ? 1536 : (restoredFullResolutionImage || originalIllustrationAlt) ? 1672 : 1200}" />`,
-    `    <meta property="og:image:height" content="${slomCivilizacijeImage ? 941 : (albanijaProtestiImage || krajRataImage) ? 864 : abuDabiImage ? 1024 : frankfurtImage ? 864 : sestDanaImage ? 864 : putinEvropaImage ? 1160 : pompejaImage ? 1014 : ed138Image ? 941 : postElectionOdihrImage ? 1024 : internationalObserversImage ? 864 : (restoredFullResolutionImage || originalIllustrationAlt) ? 941 : 630}" />`,
+    `    <meta property="og:image:width" content="${eveningImageDimensions?.[0] ?? (slomCivilizacijeImage ? 1671 : (albanijaProtestiImage || krajRataImage) ? 1536 : abuDabiImage ? 1536 : frankfurtImage ? 1536 : sestDanaImage ? 1536 : putinEvropaImage ? 1880 : pompejaImage ? 1920 : ed138Image ? 1672 : postElectionOdihrImage ? 1536 : internationalObserversImage ? 1536 : (restoredFullResolutionImage || originalIllustrationAlt) ? 1672 : 1200)}" />`,
+    `    <meta property="og:image:height" content="${eveningImageDimensions?.[1] ?? (slomCivilizacijeImage ? 941 : (albanijaProtestiImage || krajRataImage) ? 864 : abuDabiImage ? 1024 : frankfurtImage ? 864 : sestDanaImage ? 864 : putinEvropaImage ? 1160 : pompejaImage ? 1014 : ed138Image ? 941 : postElectionOdihrImage ? 1024 : internationalObserversImage ? 864 : (restoredFullResolutionImage || originalIllustrationAlt) ? 941 : 630)}" />`,
     ...(originalIllustrationAlt ? [
       `    <meta property="og:image:alt" content="${escapeHtml(originalIllustrationAlt)}" />`,
       `    <meta name="twitter:image:alt" content="${escapeHtml(originalIllustrationAlt)}" />`,

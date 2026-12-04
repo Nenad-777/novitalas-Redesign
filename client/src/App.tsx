@@ -1,3 +1,7 @@
+import MoskvaSporniTranskriptArticle from "./pages/MoskvaSporniTranskriptArticle";
+import NisPancevoVasingtonArticle from "./pages/NisPancevoVasingtonArticle";
+import NovaVladaDoKrajaDecembraArticle from "./pages/NovaVladaDoKrajaDecembraArticle";
+import AsteroidBenuHemijaZivotaArticle from "./pages/AsteroidBenuHemijaZivotaArticle";
 import StudentskiPokretDemokratijaArticle from "./pages/StudentskiPokretDemokratijaArticle";
 import SpanijaPosleIzboraArticle from "./pages/SpanijaPosleIzboraArticle";
 import VukoviPoMeriProslostiArticle from "./pages/VukoviPoMeriProslostiArticle";
@@ -369,6 +373,10 @@ function Router() {
       <NormalizePath />
 
       <Switch>
+        <Route path="/geopolitika/moskva-london-pariz-sporni-transkript" component={MoskvaSporniTranskriptArticle} />
+        <Route path="/srbija/nis-rafinerija-pancevo-ofac-licenca" component={NisPancevoVasingtonArticle} />
+        <Route path="/srbija/nova-vlada-do-kraja-decembra" component={NovaVladaDoKrajaDecembraArticle} />
+        <Route path="/nasa-planeta/kako-je-nastao-zivot-asteroid-benu" component={AsteroidBenuHemijaZivotaArticle} />
         <Route path="/srbija/studentski-pokret-pred-izazovom-demokratije" component={StudentskiPokretDemokratijaArticle} />
         <Route path="/geopolitika/spanija-posle-izbora-hoce-li-krajnja-desnica-uci-u-vladu" component={SpanijaPosleIzboraArticle} />
         <Route path="/geopolitika/evropa-pred-skupom-zimom" component={EvropaPredSkupomZimomArticle} />
