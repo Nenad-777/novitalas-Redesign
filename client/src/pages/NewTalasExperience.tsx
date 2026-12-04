@@ -4,6 +4,7 @@ import { ArrowLeft, ArrowRight, ArrowUpRight, Search, X } from "lucide-react";
 import { articleSearchIndex, searchArticles, type SearchArticle } from "../../../shared/articleSearch";
 import { SECTIONS, MagazineHeader, MagazineFooter } from "../components/MagazineChrome";
 import { articleMeta } from "../../../shared/articleMeta";
+import november2026Edition from "../../../shared/november2026Edition.json";
 import { HOME_ARTICLES } from "./homeArticles";
 import { HERO_ARTICLE } from "./Home";
 import { seoData } from "../../../shared/seo";
@@ -11,7 +12,7 @@ import "./NewTalasExperience.css";
 
 type Article = SearchArticle;
 type Issue = { id:string; name:string; articles:Article[]; cover:Article|null };
-const MONTH_NAMES = ["FEBRUAR","MART","APRIL","MAJ","JUN","JUL","AVGUST","SEPTEMBAR","OKTOBAR"];
+const MONTH_NAMES = ["FEBRUAR","MART","APRIL","MAJ","JUN","JUL","AVGUST","SEPTEMBAR","OKTOBAR","NOVEMBAR"];
 
 // Keep the existing OBJAVA workflow as the canonical source for the lead.
 const HERO = {
@@ -33,11 +34,15 @@ const chronological = (a:Article,b:Article) => (b.publishedAt||"").localeCompare
 const VERIFIED_COVERS:Record<string,string> = {
   "2026-09":"/geopolitika/amerika-nije-dobila-grenland-dobija-ono-zbog-cega-ga-je-zelela",
   "2026-02":"/nasa-planeta/alma-skriveno-jezgro",
-  "2026-10":"/obavestajni-izvori/reuters-starshield-bela-kuca-ogranicenje-ukrajina"
+  "2026-10":"/obavestajni-izvori/reuters-starshield-bela-kuca-ogranicenje-ukrajina",
+  "2026-11":"/nasa-planeta/slom-civilizacije"
 };
 const issues:Issue[] = MONTH_NAMES.map((name,i)=>{
   const id="2026-"+String(i+2).padStart(2,"0");
-  const articles=knownArticles.filter(a=>(published(a) && a.publishedAt!.startsWith(id)) || (!published(a) && a.publishedMonth===id)).sort(chronological);
+  const articles=(id==="2026-11"
+    ? [...november2026Edition]
+    : knownArticles.filter(a=>(published(a) && a.publishedAt!.startsWith(id)) || (!published(a) && a.publishedMonth===id))
+  ).sort(chronological);
   const cover=articles.find(a=>a.href===VERIFIED_COVERS[id])||articles.find(a=>Boolean(a.imageSrc))||null;
   return {id,name,articles,cover};
 }).reverse();
@@ -225,7 +230,7 @@ function SearchLanding(){
       <div className="nx-search-suggestions"><span className="nx-footer-kicker">PREDLOZI ZA PRETRAGU</span><div>{["Bela kuća","Srbija","Grenland","NASA","izbori"].map(q=><button type="button" key={q} onClick={()=>tryTerm(q)}>{q}<ArrowUpRight size={14}/></button>)}</div></div>}
   </main>;
 }
-function Library(){return <main className="nx-main nx-library"><div className="nx-library-intro"><span className="nx-eyebrow">MESEČNA ARHIVA / 2026.</span><h1>Biblioteka izdanja</h1><p>Februar — oktobar 2026.</p></div><div className="nx-library-grid">{issues.map(issue=><IssueCover key={issue.id} issue={issue}/>)}</div></main>}
+function Library(){return <main className="nx-main nx-library"><div className="nx-library-intro"><span className="nx-eyebrow">MESEČNA ARHIVA / 2026.</span><h1>Biblioteka izdanja</h1><p>Februar — novembar 2026.</p></div><div className="nx-library-grid">{issues.map(issue=><IssueCover key={issue.id} issue={issue}/>)}</div></main>}
 function Edition({id}:{id:string}){
   const issue=issues.find(i=>i.id===id);
   if(!issue)return <main className="nx-main nx-empty"><h1>Izdanje nije pronađeno</h1><a href="/izdanja">Sva izdanja</a></main>;
