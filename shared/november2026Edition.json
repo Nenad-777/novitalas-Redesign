@@ -1,0 +1,227 @@
+[
+  {
+    "href": "/nasa-planeta/slom-civilizacije",
+    "category": "Naša planeta",
+    "title": "Slom civilizacije",
+    "description": "Međunarodni dan borbe protiv nasilja nad ženama ponovo je razotkrio poražavajuću sliku čovečanstva u 21. veku.",
+    "imageSrc": "/news/slom-civilizacije.jpg",
+    "imageAlt": "Napukla kamena skulptura žene kojoj crna tkanina prekriva usta.",
+    "publishedAt": "2026-11-28"
+  },
+  {
+    "href": "/geopolitika/albanija-studenti-traze-ostavku-edija-rame",
+    "category": "Geopolitika",
+    "title": "Albanija na nogama: studenti traže ostavku Edija Rame",
+    "description": "Dan nezavisnosti Albanije obeležili su masovni antivladini protesti i sukobi demonstranata sa policijom.",
+    "imageSrc": "/news/albanija-protesti.jpg",
+    "imageAlt": "Ilustracija demonstranata naspram policijskog kordona sa štitovima.",
+    "publishedAt": "2026-11-28"
+  },
+  {
+    "href": "/srbija/deutsche-welle-suzava-se-obruc-oko-aleksandra-vucica",
+    "category": "Srbija",
+    "title": "Deutsche Welle: Sužava se obruč oko Aleksandra Vučića?",
+    "description": "Nemački međunarodni servis Deutsche Welle analizira mogućnost pokretanja krivičnih postupaka protiv bivšeg predsednika Srbije. Slučajevi zvučnog oružja, Generalštaba, pada nadstrešnice i spornih pomilovanja mogli bi postati predmet ispitivanja njegove krivične odgovornosti.",
+    "imageSrc": "/news/chair-court.jpg",
+    "imageAlt": "Prazna bordo fotelja sa dugom senkom u obliku ljudske figure.",
+    "publishedAt": "2026-11-27"
+  },
+  {
+    "href": "/nasa-planeta/covecanstvo-zaustavilo-ledeno-doba",
+    "category": "Naša planeta",
+    "title": "Čovečanstvo je zaustavilo ledeno doba?",
+    "description": "Novo naučno istraživanje ukazuje na mogućnost da je formiranje novog ledenog doba počelo još pre 2.000 godina, ali da je globalno zagrevanje prekinulo taj proces. Drevni biljni ostaci otkriveni ispod leda na kanadskom Arktiku pružaju fascinantan uvid u razmere ljudskog uticaja na prirodne cikluse naše planete.",
+    "imageSrc": "/news/ice-age-stoped.jpg",
+    "imageAlt": "Hipotetički prikaz Njujorka prekrivenog snegom i ledom.",
+    "publishedAt": "2026-11-24"
+  },
+  {
+    "href": "/kultura/andrej-zvjagincev-minotaur-beograd-festival-autorskog-filma",
+    "category": "Kultura",
+    "title": "Veliki povratak Andreja Zvjaginceva: „Minotaur“ stiže u Beograd",
+    "description": "Jedan od najznačajnijih savremenih ruskih reditelja vraća se na veliko platno filmom koji je osvojio Gran pri Filmskog festivala u Kanu. Devet godina posle ostvarenja „Bez ljubavi“, Andrej Zvjagincev u „Minotauru“ istražuje rat, moralnu odgovornost i odnos pojedinca prema moći. Beogradska publika imaće priliku da pogleda njegov novi film na 32. Festivalu autorskog filma.",
+    "imageSrc": "https://img.youtube.com/vi/hTHeFP0mcuk/hqdefault.jpg",
+    "imageAlt": "Naslovna slika zvaničnog trejlera filma Minotaur, MUBI / YouTube.",
+    "publishedAt": "2026-11-21"
+  },
+  {
+    "href": "/srbija/sta-sada-ceka-srbiju-nova-vlada-predsednicki-izbori",
+    "category": "Srbija",
+    "title": "Šta sada čeka Srbiju? Nova vlada, predsednički izbori i prvih 100 dana promena",
+    "description": "Posle pobede Studentske liste na parlamentarnim izborima i izbora novog predsednika Narodne skupštine, Srbija ulazi u novu fazu političkih promena. Predstoje predsednički izbori, formiranje vlade i prve odluke koje će pokazati kako će nova većina upravljati državom. Šta građani mogu da očekuju do kraja godine, a šta tokom prvih meseci 2027?",
+    "imageSrc": "/news/vlada-rs.jpg",
+    "imageAlt": "Zgrada Vlade Republike Srbije u Nemanjinoj ulici u Beogradu.",
+    "publishedAt": "2026-11-20"
+  },
+  {
+    "href": "/obavestajni-izvori/sajbernapad-evropska-komisija-vestacka-inteligencija",
+    "category": "Obaveštajni izvori",
+    "title": "Sajbernapad na srce Evropske unije: Brisel potvrdio da su napadači koristili veštačku inteligenciju",
+    "description": "Evropska komisija prvi put je javno potvrdila da je bila meta sajberkampanje u kojoj su korišćeni alati veštačke inteligencije. Napad je otkriven još 22. oktobra, ali je javnost o njemu obaveštena tek 19. novembra. Pojedini digitalni sistemi morali su da budu isključeni, dok identitet napadača i puni razmeri incidenta još nisu poznati.",
+    "imageSrc": "/news/brussels.jpg",
+    "imageAlt": "Zgrada Berlaymont, sedište Evropske komisije u Briselu, sa zastavama Evropske unije.",
+    "publishedAt": "2026-11-19"
+  },
+  {
+    "href": "/geopolitika/tramp-si-putin-susret-tri-sile",
+    "category": "Geopolitika",
+    "title": "Tramp, Si i Putin: susret tri sile koji bi mogao da promeni međunarodne odnose",
+    "description": "Predsednici SAD, Kine i Rusije sastaju se 19. novembra u Šenženu. Nuklearno naoružanje, Ukrajina i rivalstvo velikih sila u središtu su međunarodne pažnje.",
+    "imageSrc": "/news/three-leaders.jpg",
+    "imageAlt": "Urednička AI ilustracija Donalda Trampa, Si Đinpinga i Vladimira Putina iznad mape sveta, sa dugim senkama preko kontinenata.",
+    "publishedAt": "2026-11-18"
+  },
+  {
+    "href": "/geopolitika/prag-ustao-protiv-vlasti-protest-400000",
+    "category": "Geopolitika",
+    "title": "Prag ustao protiv vlasti: do 400.000 ljudi na najvećem protestu u istoriji samostalne Češke",
+    "description": "Stotine hiljada ljudi okupile su se 15. novembra na praškoj Letni protiv plana vlade Andreja Babiša da promeni finansiranje javnih medija. Organizatori procenjuju između 350.000 i 450.000 učesnika.",
+    "imageSrc": "https://raw.githubusercontent.com/Nenad-777/novitalas-Redesign/main/public/news/ceska-protest.jpg",
+    "imageAlt": "Građani na protestu na Letni u Pragu 15. novembra 2026. godine.",
+    "publishedAt": "2026-11-16"
+  },
+  {
+    "href": "/kultura/kada-drzava-odlucuje-ko-je-dobar-roditelj-fjord",
+    "category": "Kultura",
+    "title": "Zlatna palma stiže u Beograd: „Fjord“ otvara Festival autorskog filma",
+    "description": "Film „Fjord“ Kristijana Munđijua, dobitnik Zlatne palme u Kanu u maju 2026, otvoriće 32. Festival autorskog filma 20. novembra u 19 časova u MTS dvorani. Beogradska publika upoznaće priču o granicama roditeljstva i državne zaštite dece.",
+    "imageSrc": "https://img.youtube.com/vi/vu9Tq0WkuYc/hqdefault.jpg",
+    "imageAlt": "Naslovna slika zvaničnog trejlera filma Fjord, Madman Films / YouTube.",
+    "publishedAt": "2026-11-15"
+  },
+  {
+    "href": "/geopolitika/donbas-za-nato-uslov-za-kraj-rata",
+    "category": "Geopolitika",
+    "title": "Donbas za NATO – uslov za kraj rata?",
+    "description": "Zelenski je izjavio da su američki pregovarači otvorili pitanje povlačenja ukrajinskih snaga iz Donbasa u zamenu za članstvo u NATO-u. Formalni predlog i dogovor nisu potvrđeni.",
+    "imageSrc": "/news/donbas-nato.jpg",
+    "imageAlt": "Grafička AI ilustracija Zelenskog i Putina uz mapu Ukrajine sa izdvojenim Donbasom.",
+    "publishedAt": "2026-11-14"
+  },
+  {
+    "href": "/geopolitika/kina-vojni-manevri-tajvan-pacifik",
+    "category": "Geopolitika",
+    "title": "Kina rasporedila više od 100 brodova oko Tajvana i u Pacifiku: Veliki vojni manevri bez najave",
+    "description": "Prema informacijama koje je 13. novembra objavio Reuters, kineske pomorske snage početkom meseca izvele su opsežne manevre u zapadnom Pacifiku. Tajvanski zvaničnici tvrde da je u jednom trenutku bilo raspoređeno više od stotinu brodova.",
+    "imageSrc": "/news/kineska-flota.jpg",
+    "imageAlt": "AI generisana ilustracija kineske pomorske formacije na otvorenom moru.",
+    "publishedAt": "2026-11-13"
+  },
+  {
+    "href": "/geopolitika/da-li-je-pocela-nova-era-srpske-diplomatije",
+    "category": "Geopolitika",
+    "title": "Da li je počela nova era srpske diplomatije?",
+    "description": "Diplomatski susreti Studentske liste sa predstavnicima SAD, Rusije, Italije i Kanade otvaraju pitanje može li Srbija dobiti predvidljiviju i institucionalno odgovorniju spoljnu politiku.",
+    "imageSrc": "/news/srbija-nova-diplomatija.jpg",
+    "imageAlt": "Simbolička ilustracija zastave Srbije okružene zastavama SAD, Rusije, EU, Italije i Kanade.",
+    "publishedAt": "2026-11-13"
+  },
+  {
+    "href": "/geopolitika/da-li-je-na-pomolu-kraj-rata",
+    "category": "Geopolitika",
+    "title": "Da li je na pomolu kraj rata?",
+    "description": "Posle pregovora u Abu Dabiju, američki izaslanici doputovali su u Moskvu na razgovore sa Vladimirom Putinom. Diplomatski kontakti se intenziviraju, ali teritorijalna pitanja i bezbednosne garancije za Ukrajinu ostaju najveće prepreke mogućem mirovnom sporazumu.",
+    "imageSrc": "/news/kraj-rata-ukrajina.jpg",
+    "imageAlt": "Simbolička AI ilustracija pregovaračkog stola sa dokumentom i maslinovom grančicom, uz pogled na Kremlj.",
+    "publishedAt": "2026-11-12"
+  },
+  {
+    "href": "/geopolitika/svet-pozdravlja-promene-u-srbiji-izborna-pobeda-nije-dovoljna",
+    "category": "Geopolitika",
+    "title": "Svet pozdravlja promene u Srbiji, ali upozorava: izborna pobeda nije dovoljna",
+    "description": "Politički preokret u Srbiji izazvao je reakcije Vašingtona, Brisela, Moskve i Kijeva. Međunarodni partneri prate budući pravac Beograda, dok se očekuju konkretne institucionalne reforme.",
+    "imageSrc": "/news/world-serbia.jpg",
+    "imageAlt": "Minimalistička urednička ilustracija Beograda u središtu diplomatske pažnje Evropske unije, SAD, Rusije i Ukrajine.",
+    "publishedAt": "2026-11-10"
+  },
+  {
+    "href": "/srbija/pocinje-rad-nove-skupstine-sta-srbiju-ceka-posle-17-novembra",
+    "category": "Srbija",
+    "title": "Počinje rad nove Skupštine: šta Srbiju čeka posle 17. novembra?",
+    "description": "Konstitutivna sednica zakazana je za 17. novembar. Objašnjavamo kako se potvrđuju mandati, bira skupštinsko rukovodstvo i formira nova Vlada.",
+    "imageSrc": "/news/skupstina-pocetak.jpg",
+    "imageAlt": "Noćna fotografija osvetljene zgrade Narodne skupštine Republike Srbije.",
+    "publishedAt": "2026-11-08"
+  },
+  {
+    "href": "/geopolitika/zaporozje-bez-spoljasnjeg-napajanja-rezervni-generatori",
+    "category": "Geopolitika",
+    "title": "Nuklearna elektrana Zaporožje ostala bez spoljašnjeg napajanja: Uključeni rezervni generatori",
+    "description": "Najveća nuklearna elektrana u Evropi ponovo je izgubila vezu sa elektroenergetskom mrežom. Rezervni dizel-generatori obezbeđuju rad bezbednosnih sistema, dok ukrajinski Energoatom upozorava na rizike ukoliko prekid potraje. Prema saopštenju uprave elektrane, nivo radijacije je normalan.",
+    "imageSrc": "/news/Zaporozje.JPG",
+    "imageAlt": "Arhivski panoramski pogled na nuklearnu elektranu Zaporožje i susednu termoelektranu.",
+    "publishedAt": "2026-11-08"
+  },
+  {
+    "href": "/geopolitika/moskva-kijev-abu-dabi-pregovori",
+    "category": "Geopolitika",
+    "title": "Moskva i Kijev šalju visoke zvaničnike u Abu Dabi: Novi pokušaj da se zaustavi rat",
+    "description": "Rusija, Ukrajina i Sjedinjene Američke Države pripremaju novi krug pregovora, najavljen za 10. i 11. novembar u Ujedinjenim Arapskim Emiratima. Najavljene teme obuhvataju posleratne bezbednosne aranžmane, smanjenje napetosti, humanitarna pitanja i naredne korake ka okončanju rata.",
+    "imageSrc": "/news/abu-dabi-pregovori.jpg",
+    "imageAlt": "Panorama Abu Dabija sa savremenim neboderima uz obalu u suton.",
+    "publishedAt": "2026-11-08"
+  },
+  {
+    "href": "/srbija/moze-li-sud-da-ponisti-pomilovanja-aleksandra-vucica",
+    "category": "Srbija",
+    "title": "Može li sud da poništi pomilovanja Aleksandra Vučića?",
+    "description": "Anketna komisija najavila je inicijativu za sudsko osporavanje pomilovanja 49 osoba koje je Aleksandar Vučić doneo 27. septembra. Od vrhovne javne tužiteljke Zagorke Dolovac očekuje se da razmotri pokretanje postupka pred Upravnim sudom. Istovremeno, Tužilaštvo za organizovani kriminal proverava dokumentaciju o donošenju spornih odluka.",
+    "imageSrc": "/news/anketna-pomilovanja.jpg",
+    "imageAlt": "Minimalistička urednička ilustracija vage pravde, suda i zapečaćenih dokumenata.",
+    "publishedAt": "2026-11-05"
+  },
+  {
+    "href": "/srbija/konacni-rezultati-izbora-sta-sada-sledi",
+    "category": "Srbija",
+    "title": "Konačni rezultati izbora su proglašeni: Šta sada sledi i kada Srbija dobija novu vlast?",
+    "description": "RIK je potvrdio 140 mandata Studentske liste, 103 mandata liste „Aleksandar Vučić – Ujedinjena Srbija“ i sedam mandata manjinskih lista. Objašnjavamo korake do konstituisanja Skupštine i izbora nove Vlade.",
+    "imageSrc": "/news/serbian-flag.jpg",
+    "imageAlt": "Akvarelna ilustracija zastave Srbije i Narodne skupštine.",
+    "publishedAt": "2026-11-05"
+  },
+  {
+    "href": "/geopolitika/tramp-izgubio-kongres-rat-sa-iranom-ostaje",
+    "category": "Geopolitika",
+    "title": "Tramp izgubio Kongres, rat sa Iranom ostaje: Šta sada čeka svet?",
+    "description": "Demokrate su osvojile većinu u oba doma Kongresa, ali Donald Tramp zadržava ovlašćenja za vođenje rata sa Iranom. Šta izborni rezultat menja u Vašingtonu, a šta ne?",
+    "imageSrc": "/news/trump-lost-congres.JPG",
+    "imageAlt": "Donald Tramp govori tokom intervjua u Ovalnom kabinetu Bele kuće, 4. februara 2026.",
+    "publishedAt": "2026-11-05"
+  },
+  {
+    "href": "/geopolitika/amerika-pred-preokretom-demokrate-predstavnicki-dom",
+    "category": "Geopolitika",
+    "title": "Amerika pred preokretom: Demokrate na putu da preuzmu Predstavnički dom",
+    "description": "Američki mediji projektuju da će Demokratska stranka osvojiti većinu u Predstavničkom domu Kongresa, čime bi republikanci predsednika Donalda Trampa izgubili kontrolu nad jednim od dva doma američkog parlamenta. Prema Reutersu, takav ishod mogao bi značajno da promeni odnos snaga u Vašingtonu tokom preostale dve godine Trampovog mandata.",
+    "imageSrc": "/news/capitol-night.jpg",
+    "imageAlt": "Osvetljena zgrada američkog Kapitola u Vašingtonu u sumrak.",
+    "publishedAt": "2026-11-04"
+  },
+  {
+    "href": "/srbija/associated-press-o-srbiji-posle-izbora",
+    "category": "Srbija",
+    "title": "Associated Press o Srbiji posle izbora: Hapšenja, ostavke i promene u institucijama",
+    "description": "Američka agencija Associated Press opisuje istrage, ostavke i promene u medijima i institucijama Srbije nakon parlamentarnih izbora 25. oktobra.",
+    "imageSrc": "/news/ap-about-serbia.jpg",
+    "imageAlt": "Minimalistička urednička ilustracija Narodne skupštine Srbije.",
+    "publishedAt": "2026-11-03"
+  },
+  {
+    "href": "/srbija/alta-banka-iznosenje-novca-zastita-gradjana",
+    "category": "Srbija",
+    "title": "ALTA banka: Ko je iznosio novac iz Srbije i ko će zaštititi građane?",
+    "description": "Oduzimanje dozvole za rad ALTA banci, neposredno nakon političkog preokreta u Srbiji, otvorilo je ozbiljna pitanja o mogućem iznošenju kapitala iz zemlje i odgovornosti institucija koje su morale da nadziru finansijske tokove. Tužilaštvo za organizovani kriminal proverava transfere novca u inostranstvo, dok su građani, ruski emigranti, preduzetnici i zaposleni ostali suočeni sa neizvesnošću. U središtu afere nalazi se banka u vlasništvu Davora Macure, čiji je poslovni uspon godinama bio povezan sa velikim državnim poslovima.",
+    "imageSrc": "/alta-national.jpg",
+    "imageAlt": "Simbolična urednička ilustracija otvorenog praznog bankarskog sefa.",
+    "publishedAt": "2026-11-01"
+  },
+  {
+    "href": "/geopolitika/nemacka-bunt-nove-generacije-frankfurt",
+    "category": "Geopolitika",
+    "title": "Nemačka pred buntom nove generacije: Šta se dogodilo u Frankfurtu?",
+    "description": "Desetine hiljada mladih demonstrirale su širom Nemačke zahtevajući bolje obrazovanje, pristupačniji život i promene državnih prioriteta. Protesti su uglavnom protekli mirno, ali su u Frankfurtu izbili ozbiljni neredi, praćeni pljačkom prodavnica i sukobima sa policijom. Novi talas generacijskog nezadovoljstva otvorio je pitanje koliko evropske vlasti razumeju probleme mladih.",
+    "imageSrc": "/news/frankfurt-nova-generacija.jpg",
+    "imageAlt": "Crveno-crna urednička ilustracija podignutih pesnica ispred panorame Frankfurta, kao simbol protesta nove generacije u Nemačkoj.",
+    "publishedAt": "2026-11-01"
+  }
+]
