@@ -1,5 +1,7 @@
 import NisPancevoVasingtonArticle from "./pages/NisPancevoVasingtonArticle";
 import NovaVladaDoKrajaDecembraArticle from "./pages/NovaVladaDoKrajaDecembraArticle";
+import IceAgeBirdsArticle from "./pages/IceAgeBirdsArticle";
+import SuboticaIndictmentArticle from "./pages/SuboticaIndictmentArticle";
 import AsteroidBenuHemijaZivotaArticle from "./pages/AsteroidBenuHemijaZivotaArticle";
 import StudentskiPokretDemokratijaArticle from "./pages/StudentskiPokretDemokratijaArticle";
 import SpanijaPosleIzboraArticle from "./pages/SpanijaPosleIzboraArticle";
@@ -782,6 +784,7 @@ function Router() {
             OBAVEŠTAJNI IZVORI
            ========================= */}
         <Route path="/obavestajni-izvori/spijunska-afera-nemacka-evropske-sluzbe-strahuju-za-tajne" component={BNDHanningEspionage2026Article} />
+        <Route path="/obavestajni-izvori/eksploziv-rusija-srbija-optuznica-subotica" component={SuboticaIndictmentArticle} />
         <Route path="/obavestajni-izvori" component={ObavestajniIndex} />
 
         <Route
@@ -977,6 +980,7 @@ function Router() {
           component={MouseHumanBrainArticle}
         />
 
+        <Route path="/nasa-planeta/umetnost-iz-ledenog-doba-ptice-hohle-fels" component={IceAgeBirdsArticle} />
         <Route path="/nasa-planeta" component={NasaPlanetaIndex} />
 
         <Route
