@@ -18,6 +18,7 @@ type NasaPlanetaArticle = {
 };
 
 const ARTICLES: NasaPlanetaArticle[] = [
+  {"href":"/nasa-planeta/umetnost-iz-ledenog-doba-ptice-hohle-fels","img":"/news/ice-age-birds.jpg","alt":"Dve ptičje figurine od mamutove kljove iz pećine Hohle Fels na crnoj pozadini","title":"Umetnost iz ledenog doba: Čudesno otkriće staro 40.000 godina","description":"Dve minijaturne skulpture ptica od mamutove kljove, pronađene u nemačkoj pećini, otkrivaju fascinantne detalje o umetničkom stvaralaštvu praistorijskog čoveka.","imageCredit":"Foto: © Universität Tübingen – Ralf Ehmann / Grafik: urmu"},
   {
     href: "/nasa-planeta/najstariji-brodolom-kekova-turska-4700-godina",
     img: "/news/kekova-approved-full.webp",
@@ -471,7 +472,7 @@ export default function NasaPlanetaIndex() {
                 <img
                   src={hero.img}
                   alt={hero.alt}
-                  className="w-full h-[300px] md:h-[480px] object-cover object-center block transition-transform duration-500 group-hover:scale-[1.02]"
+                  className={hero.img === "/news/ice-age-birds.jpg" ? "w-full h-[300px] md:h-[480px] object-contain object-center block bg-black" : "w-full h-[300px] md:h-[480px] object-cover object-center block transition-transform duration-500 group-hover:scale-[1.02]"}
                   decoding="async"
                 />
               </div>

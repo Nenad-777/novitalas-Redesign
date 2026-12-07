@@ -101,11 +101,14 @@ function IssueCover({issue}:{issue:Issue}){
     <div className="nx-issue-caption"><strong>{issue.name} 2026.</strong><ArrowUpRight size={19}/></div>
   </a>;
 }
+const fullPressPhoto = (src?: string) => src === "/news/ice-age-birds-share.jpg";
+const fullPressPhotoStyle = {objectFit:"contain",backgroundColor:"#000",transform:"none"} as const;
+const storyPhotoSrc = (src?: string) => fullPressPhoto(src) ? "/news/ice-age-birds.jpg" : src;
 function StoryCard({article}:{article:Article}){
   const [imageFailed,setImageFailed]=useState(false);
   const hasImage=Boolean(article.imageSrc)&&!imageFailed;
   return <article className="nx-story-card">
-    <TrailerMedia path={article.href} className="nx-story-photo"><a href={article.href} className={"nx-story-photo"+(!hasImage?" nx-story-typographic":"")}>{hasImage?<img src={article.imageSrc} alt={article.imageAlt||article.title} loading="lazy" onError={()=>setImageFailed(true)}/>:<span className="nx-story-placeholder"><strong>NOVI TALAS</strong><small>{sectionLabel(article)}</small></span>}</a></TrailerMedia>
+    <TrailerMedia path={article.href} className="nx-story-photo"><a href={article.href} className={"nx-story-photo"+(!hasImage?" nx-story-typographic":"")}>{hasImage?<img src={storyPhotoSrc(article.imageSrc)} alt={article.imageAlt||article.title} style={fullPressPhoto(article.imageSrc) ? fullPressPhotoStyle : undefined} loading="lazy" onError={()=>setImageFailed(true)}/>:<span className="nx-story-placeholder"><strong>NOVI TALAS</strong><small>{sectionLabel(article)}</small></span>}</a></TrailerMedia>
     <div className="nx-story-text"><LabelLink href={sectionHref(article)}>{sectionLabel(article)}</LabelLink><h3><a href={article.href}>{article.title}</a></h3><p>{article.description}</p></div>
   </article>;
 }
@@ -114,7 +117,7 @@ function DeskBrief({article,index}:{article:Article;index:number}){
   return <article className="nx-desk-story">
     <span className="nx-desk-number" aria-hidden="true">{String(index+1).padStart(2,"0")}</span>
     <div className="nx-desk-copy"><LabelLink href={sectionHref(article)}>{sectionLabel(article)}</LabelLink><h3><a href={article.href}>{article.title}</a></h3></div>
-    {article.imageSrc&&<a className="nx-desk-thumb" href={article.href} tabIndex={-1} aria-hidden="true"><img src={article.imageSrc} alt="" loading="lazy"/></a>}
+    {article.imageSrc&&<a className="nx-desk-thumb" href={article.href} tabIndex={-1} aria-hidden="true"><img src={storyPhotoSrc(article.imageSrc)} alt="" style={fullPressPhoto(article.imageSrc) ? fullPressPhotoStyle : undefined} loading="lazy"/></a>}
   </article>;
 }
 function IssueTeaser({issue}:{issue:Issue}){
@@ -126,7 +129,7 @@ function IssueTeaser({issue}:{issue:Issue}){
 }
 function SectionLead({article}:{article:Article}){
   return <article className="nx-section-lead-story">
-    <TrailerMedia path={article.href} className="nx-section-lead-image"><a href={article.href} className="nx-section-lead-image">{article.imageSrc?<img src={article.imageSrc} alt={article.imageAlt||article.title} loading="lazy"/>:<span className="nx-section-lead-placeholder">NOVI TALAS</span>}</a></TrailerMedia>
+    <TrailerMedia path={article.href} className="nx-section-lead-image"><a href={article.href} className="nx-section-lead-image">{article.imageSrc?<img src={storyPhotoSrc(article.imageSrc)} alt={article.imageAlt||article.title} style={fullPressPhoto(article.imageSrc) ? fullPressPhotoStyle : undefined} loading="lazy"/>:<span className="nx-section-lead-placeholder">NOVI TALAS</span>}</a></TrailerMedia>
     <div className="nx-section-lead-copy"><span className="nx-eyebrow">NAJNOVIJE U RUBRICI</span><h2><a href={article.href}>{article.title}</a></h2><p>{article.description}</p><a className="nx-section-lead-open" href={article.href}>Pročitaj vest <ArrowUpRight size={16} aria-hidden="true"/></a></div>
   </article>;
 }

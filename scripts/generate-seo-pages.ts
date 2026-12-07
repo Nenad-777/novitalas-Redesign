@@ -44,12 +44,16 @@ import {
 
 const SITE_BASE = "https://novitalas.org";
 const EVENING_IMAGE_DIMENSIONS: Record<string, readonly [number, number]> = {
+  "https://novitalas.org/news/ice-age-birds-share.jpg": [1200, 630],
+  "https://novitalas.org/news/geografija-skrivene-pretnje.jpg": [1600, 900],
   "https://novitalas.org/news/sporni-transkript-moskva.png": [1672, 941],
   "https://novitalas.org/news/pancevo-marek-slusarczyk.jpg": [1000, 666],
   "https://novitalas.org/news/dom-narodne-skupstine.jpg": [4000, 3000],
   "https://novitalas.org/news/benu-nasa.jpg": [1920, 1440],
 };
 const ORIGINAL_ILLUSTRATION_ALTS = [
+  ["https://novitalas.org/news/ice-age-birds-share.jpg","Dve ptičje figurine od mamutove kljove iz pećine Hohle Fels na crnoj pozadini. Foto: © Universität Tübingen – Ralf Ehmann / Grafik: urmu"],
+  ["https://novitalas.org/news/geografija-skrivene-pretnje.jpg","Karta Evrope sa Srbijom u bordo boji i simboličnom tamnom senkom"],
   ["https://novitalas.org/news/sporni-transkript-moskva.png", "Prazan papir na diplomatskom stolu između obrisa Londona, Pariza i Moskve."],
   ["https://novitalas.org/news/pancevo-marek-slusarczyk.jpg", "Arhivski snimak Rafinerije nafte u Pančevu iz vazduha."],
   ["https://novitalas.org/news/dom-narodne-skupstine.jpg", "Arhivska fotografija Doma Narodne skupštine u Beogradu."],
