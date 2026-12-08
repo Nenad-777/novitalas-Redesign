@@ -101,9 +101,9 @@ function IssueCover({issue}:{issue:Issue}){
     <div className="nx-issue-caption"><strong>{issue.name} 2026.</strong><ArrowUpRight size={19}/></div>
   </a>;
 }
-const fullPressPhoto = (src?: string) => src === "/news/ice-age-birds-share.jpg";
+const fullPressPhoto = (src?: string) => src === "/news/ice-age-birds-share.jpg" || src === "/news/landtag-saksonija-anhalt.webp";
 const fullPressPhotoStyle = {objectFit:"contain",backgroundColor:"#000",transform:"none"} as const;
-const storyPhotoSrc = (src?: string) => fullPressPhoto(src) ? "/news/ice-age-birds.jpg" : src;
+const storyPhotoSrc = (src?: string) => src === "/news/ice-age-birds-share.jpg" ? "/news/ice-age-birds.jpg" : src;
 function StoryCard({article}:{article:Article}){
   const [imageFailed,setImageFailed]=useState(false);
   const hasImage=Boolean(article.imageSrc)&&!imageFailed;
