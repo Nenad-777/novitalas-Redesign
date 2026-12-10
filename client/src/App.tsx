@@ -1,5 +1,6 @@
 import NisPancevoVasingtonArticle from "./pages/NisPancevoVasingtonArticle";
 import NovaVladaDoKrajaDecembraArticle from "./pages/NovaVladaDoKrajaDecembraArticle";
+import MilitarySchengenArticle from "./pages/MilitarySchengenArticle";
 import AfdSaksonijaAnhaltArticle from "./pages/AfdSaksonijaAnhaltArticle";
 import IceAgeBirdsArticle from "./pages/IceAgeBirdsArticle";
 import SuboticaIndictmentArticle from "./pages/SuboticaIndictmentArticle";
@@ -403,6 +404,7 @@ function Router() {
         <Route path="/izdanje-lab" component={OpenEditionPilot} />
         <Route path="/magazini-lab" component={MonthlyMagazinesPilot} />
         <Route path="/izdanja" component={NewTalasExperience} />
+        <Route path="/geopolitika/vojni-sengen-evropa-otvara-granice" component={MilitarySchengenArticle} />
         <Route path="/geopolitika/afd-vodi-saksoniju-anhalt" component={AfdSaksonijaAnhaltArticle} />
         <Route path="/geopolitika" component={NewTalasExperience} />
         <Route path="/srbija" component={NewTalasExperience} />
