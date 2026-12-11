@@ -21,6 +21,7 @@ import SrbijaNaredniKoraciArticle from "./pages/SrbijaNaredniKoraciArticle";
 import EuropeanCommissionCyberattackArticle from "./pages/EuropeanCommissionCyberattackArticle";
 import PragueLetnaNovember2026Article from "./pages/PragueLetnaNovember2026Article";
 import OceNasArticle from "./pages/OceNasArticle";
+import InkDannyBoyleArticle from "./pages/InkDannyBoyleArticle";
 import FjordMungiuArticle from "./pages/FjordMungiuArticle";
 import TrumpXiPutinSummitArticle from "./pages/TrumpXiPutinSummitArticle";
 import DonbasNatoArticle from "./pages/DonbasNatoArticle";
@@ -1154,6 +1155,7 @@ function Router() {
         <Route path="/geopolitika/kina-vojni-manevri-tajvan-pacifik" component={KinaVojniManevriArticle} />
         <Route path="/geopolitika/da-li-je-pocela-nova-era-srpske-diplomatije" component={NovaEraSrpskeDiplomatijeArticle} />
         <Route path="/kultura/oce-nas-izmedju-vere-i-straha" component={OceNasArticle} />
+        <Route path="/kultura/mastilo-i-moc-ink-deni-bojl" component={InkDannyBoyleArticle} />
         <Route path="/kultura/kada-drzava-odlucuje-ko-je-dobar-roditelj-fjord" component={FjordMungiuArticle} />
         <Route path="/geopolitika/prag-ustao-protiv-vlasti-protest-400000" component={PragueLetnaNovember2026Article} />
         <Route path="/obavestajni-izvori/sajbernapad-evropska-komisija-vestacka-inteligencija" component={EuropeanCommissionCyberattackArticle} />
