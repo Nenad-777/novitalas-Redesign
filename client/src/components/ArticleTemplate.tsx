@@ -70,7 +70,7 @@ type ArticleTemplateProps = {
   imageBeforeDeck?: boolean;
   deckBeforeImage?: boolean;
   localVideo?: { src: string; poster: string; title: string };
-  videoHero?: { youtubeId: string; title: string; credit?: string };
+  videoHero?: { youtubeId: string; title: string; credit?: string; placement?: "afterDeck" };
   paragraphs: ArticleParagraph[];
   infoBox?: InfoBox;
   backHref: string;
@@ -165,7 +165,7 @@ export default function ArticleTemplate({
         <article lang="sr" data-story-article="true" className={embedded ? "max-w-[860px] mx-auto px-5" : "nx-reading-article max-w-[860px] mx-auto px-5"}>
           {localVideo && <div className="mb-8"><EditorialVideo {...localVideo}/></div>}
           {/* Video hero */}
-          {imageFirst && videoHero ? (
+          {imageFirst && videoHero && videoHero.placement !== "afterDeck" ? (
             <div className="mb-8">
               <div className="relative w-full aspect-video min-h-[202px] overflow-hidden border" style={{ borderColor: isDark ? "#2a2a2e" : "#eee", backgroundColor: "#000" }}>
                 <iframe
@@ -255,6 +255,23 @@ export default function ArticleTemplate({
           ) : null}
 
           {deckBeforeImage && deckElement}
+
+          {videoHero?.placement === "afterDeck" ? (
+            <figure className="mt-7 mb-3">
+              <div className="relative w-full aspect-video overflow-hidden border" style={{ borderColor: isDark ? "#2a2a2e" : "#eee", backgroundColor: "#000" }}>
+                <iframe
+                  src={`https://www.youtube-nocookie.com/embed/${videoHero.youtubeId}?rel=0`}
+                  title={videoHero.title}
+                  className="absolute inset-0 w-full h-full"
+                  allow="accelerometer; encrypted-media; gyroscope; picture-in-picture; web-share"
+                  allowFullScreen
+                  referrerPolicy="strict-origin-when-cross-origin"
+                />
+              </div>
+              <ImageCaption credit={<>{videoHero.credit} · <a className="underline" href={`https://www.youtube.com/watch?v=${videoHero.youtubeId}`}>Otvori na YouTube-u</a></>} />
+              {imageCredit ? <ImageCaption credit={imageCredit} /> : null}
+            </figure>
+          ) : null}
 
           {/* Glavna ilustracija */}
           {!imageFirst && imageSrc && !videoHero && !localVideo ? (
