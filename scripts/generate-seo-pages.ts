@@ -44,6 +44,7 @@ import {
 
 const SITE_BASE = "https://novitalas.org";
 const EVENING_IMAGE_DIMENSIONS: Record<string, readonly [number, number]> = {
+  "https://novitalas.org/news/baric-eksplozija.jpg": [1920, 1080],
   "https://novitalas.org/news/ink-premijera-toronto.jpg": [1600, 900],
   "https://novitalas.org/news/izrael-posle-netanjahua.jpg": [1664, 936],
   "https://novitalas.org/news/military-schengen.jpg": [1664, 936],
@@ -56,6 +57,7 @@ const EVENING_IMAGE_DIMENSIONS: Record<string, readonly [number, number]> = {
   "https://novitalas.org/news/benu-nasa.jpg": [1920, 1440],
 };
 const ORIGINAL_ILLUSTRATION_ALTS = [
+  ["https://novitalas.org/news/baric-eksplozija.jpg","Grafička ilustracija velikog crnog oblaka eksplozije na crvenoj podlozi."],
   ["https://novitalas.org/news/ink-premijera-toronto.jpg","Gaj Pirs, Džek O’Konel i Deni Bojl na premijeri filma „Ink“ u Torontu. Foto: Gabriel Hutchinson / Wikimedia Commons, CC BY-SA 4.0."],
   ["https://novitalas.org/news/izrael-posle-netanjahua.jpg","Prazna tamnoplava stolica i senka profila Benjamina Netanjahua na zidu."],
   ["https://novitalas.org/news/military-schengen.jpg","Zlatna linija prolazi kroz poravnate otvore četiri svetle pregrade na tamnoplavoj pozadini."],
