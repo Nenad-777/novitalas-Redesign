@@ -142,6 +142,11 @@ function Home(){
       {SECTIONS.map(section=><a key={section.slug} href={"/"+section.slug}>{section.label}</a>)}
     </nav>
     <div className="nx-intro"><span className="nx-eyebrow">NASLOVNA</span><span className="nx-desktop-editorial-note">Glavna priča · Najnovije · Izdanja</span></div>
+    <aside id="uzivo" aria-labelledby="nx-live-obrenovac-title" style={{display:"flex",flexWrap:"wrap",alignItems:"baseline",columnGap:14,rowGap:4,padding:"12px 0",marginBottom:18,borderBlock:"1px solid var(--nx-line)"}}>
+      <span className="nx-eyebrow">UŽIVO</span>
+      <h2 id="nx-live-obrenovac-title" style={{fontFamily:"var(--nx-serif)",fontSize:"clamp(18px,2vw,25px)",lineHeight:1.25,margin:0}}>Građani prijavili snažne detonacije kod Obrenovca; uzrok nije potvrđen</h2>
+      <a href="https://n1info.rs/vesti/radulovic-bilo-je-cetiri-pet-eksplozija-cule-su-se-iz-barica/" className="nx-label-link">Izvor: N1 <ArrowUpRight size={13} aria-hidden="true"/></a>
+    </aside>
     <div className="nx-desktop-opening">
       <section className="nx-hero">
         <TrailerMedia path={HERO.href} className="nx-hero-photo"><a href={HERO.href} className="nx-hero-photo" style={{aspectRatio:"auto",height:"auto",alignSelf:"stretch",minHeight:0,background:"transparent"}}><img src={HERO.image} alt={HERO.imageAlt} style={{position:"static",height:"auto",objectFit:"contain"}} /></a></TrailerMedia>
