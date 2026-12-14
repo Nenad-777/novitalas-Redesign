@@ -1,6 +1,7 @@
 import NisPancevoVasingtonArticle from "./pages/NisPancevoVasingtonArticle";
 import NovaVladaDoKrajaDecembraArticle from "./pages/NovaVladaDoKrajaDecembraArticle";
 import BaricAnalizaArticle from "./pages/BaricAnalizaArticle";
+import BaricSvetskiMedijiArticle from "./pages/BaricSvetskiMedijiArticle";
 import MilitarySchengenArticle from "./pages/MilitarySchengenArticle";
 import NetanyahuEisenkotArticle from "./pages/NetanyahuEisenkotArticle";
 import AfdSaksonijaAnhaltArticle from "./pages/AfdSaksonijaAnhaltArticle";
@@ -792,6 +793,7 @@ function Router() {
             OBAVEŠTAJNI IZVORI
            ========================= */}
         <Route path="/obavestajni-izvori/spijunska-afera-nemacka-evropske-sluzbe-strahuju-za-tajne" component={BNDHanningEspionage2026Article} />
+        <Route path="/obavestajni-izvori/baric-u-svetskim-medijima" component={BaricSvetskiMedijiArticle} />
         <Route path="/obavestajni-izvori/baric-evropski-talas-sabotaza" component={BaricAnalizaArticle} />
         <Route path="/obavestajni-izvori/eksploziv-rusija-srbija-optuznica-subotica" component={SuboticaIndictmentArticle} />
         <Route path="/obavestajni-izvori" component={ObavestajniIndex} />
