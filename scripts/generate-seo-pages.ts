@@ -45,6 +45,9 @@ import {
 const SITE_BASE = "https://novitalas.org";
 const EVENING_IMAGE_DIMENSIONS: Record<string, readonly [number, number]> = {
   "https://novitalas.org/news/baric-eksplozija.jpg": [1920, 1080],
+  "https://novitalas.org/news/akira-digitalni-kriminal.jpg": [1920, 1080],
+  "https://novitalas.org/news/leonid-sejka.jpg": [1920, 1080],
+  "https://novitalas.org/news/g20-samit-2026.jpg": [1920, 1080],
   "https://novitalas.org/news/baric-arhivska-2015.jpg": [4608, 2592],
   "https://novitalas.org/news/ink-premijera-toronto.jpg": [1600, 900],
   "https://novitalas.org/news/izrael-posle-netanjahua.jpg": [1664, 936],
@@ -59,6 +62,9 @@ const EVENING_IMAGE_DIMENSIONS: Record<string, readonly [number, number]> = {
 };
 const ORIGINAL_ILLUSTRATION_ALTS = [
   ["https://novitalas.org/news/baric-eksplozija.jpg","Grafička ilustracija velikog crnog oblaka eksplozije na crvenoj podlozi."],
+  ["https://novitalas.org/news/akira-digitalni-kriminal.jpg","Mreža tankih crnih linija i čvorišta sa dva tamnocrvena kraja u središtu."],
+  ["https://novitalas.org/news/leonid-sejka.jpg","Odbačeni predmeti i komad luka u prvom planu, s obrisom zamka u daljini."],
+  ["https://novitalas.org/news/g20-samit-2026.jpg","Kružni konferencijski sto sa obrisima kontinenata, posmatran odozgo."],
   ["https://novitalas.org/news/baric-arhivska-2015.jpg","Pogled iz vazduha na Barič, Savu i fabrički kompleks „Prve iskre“, 2015."],
   ["https://novitalas.org/news/ink-premijera-toronto.jpg","Gaj Pirs, Džek O’Konel i Deni Bojl na premijeri filma „Ink“ u Torontu. Foto: Gabriel Hutchinson / Wikimedia Commons, CC BY-SA 4.0."],
   ["https://novitalas.org/news/izrael-posle-netanjahua.jpg","Prazna tamnoplava stolica i senka profila Benjamina Netanjahua na zidu."],
