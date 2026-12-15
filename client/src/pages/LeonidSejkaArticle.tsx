@@ -6,8 +6,8 @@ export default function LeonidSejkaArticle() {
       path="/kultura/leonid-sejka-potraga-za-izgubljenom-celinom"
       sectionLabel="KULTURA"
       dateLabel="15. DECEMBAR 2026."
-      title="Leonid Šejka: Potraga za izgubljenom celinom"
-      deck="Od odbačenih predmeta do renesansnih ideala, Šejka je tražio sliku u kojoj bi duhovno i materijalno ponovo mogli da pripadaju istom svetu."
+      title="Leonid Šejka, 56 godina kasnije: Šta je slikar video u odbačenim stvarima?"
+      deck="Na godišnjicu smrti jednog od pokretača Mediale, vraćamo se slikaru koji je odbačene predmete unosio u umetnost da bi pokazao veze koje u svakodnevnom životu više ne primećujemo."
       deckBeforeImage
       imageSrc="/news/leonid-sejka.jpg"
       imageAlt="Odbačeni predmeti i komad luka u prvom planu, s obrisom zamka u daljini."
