@@ -66,6 +66,9 @@ import { ThemeProvider } from "./contexts/ThemeContext";
 import GardijanStudentskiPokretArticle from "./pages/GardijanStudentskiPokretArticle";
 import MedjunarodniPosmatraciArticle from "./pages/MedjunarodniPosmatraciArticle";
 import ShakespeareMarloweArticle from "./pages/ShakespeareMarloweArticle";
+import AkiraDistopijaArticle from "./pages/AkiraDistopijaArticle";
+import LeonidSejkaArticle from "./pages/LeonidSejkaArticle";
+import G20MajamiArticle from "./pages/G20MajamiArticle";
 import Home from "./pages/Home";
 import NewTalasExperience from "./pages/NewTalasExperience";
 import OpenEditionPilot from "./pages/OpenEditionPilot";
@@ -430,6 +433,9 @@ function Router() {
         <Route path="/izdanja/:month" component={NewTalasExperience} />
         <Route path="/geopolitika/amerika-pred-preokretom-demokrate-predstavnicki-dom" component={AmerikaPredPreokretomArticle} />
         <Route path="/" component={NewTalasExperience} />
+        <Route path="/obavestajni-izvori/anatomija-digitalnog-kriminala-akira" component={AkiraDistopijaArticle} />
+        <Route path="/kultura/leonid-sejka-potraga-za-izgubljenom-celinom" component={LeonidSejkaArticle} />
+        <Route path="/geopolitika/g20-svet-izmedju-saradnje-i-suparnistva" component={G20MajamiArticle} />
         <Route path="/srbija/vilson-upozorio-na-beloruski-scenario-svet-ce-pratiti-izbore-u-srbiji" component={WilsonCrtaElectionArticle} />
         <Route
           path="/geopolitika/da-li-rusija-sprema-jos-300000-vojnika-za-rat-u-ukrajini"
