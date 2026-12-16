@@ -22,6 +22,7 @@ import MinotaurZvjagincevArticle from "./pages/MinotaurZvjagincevArticle";
 import SrbijaNaredniKoraciArticle from "./pages/SrbijaNaredniKoraciArticle";
 import EuropeanCommissionCyberattackArticle from "./pages/EuropeanCommissionCyberattackArticle";
 import PragueLetnaNovember2026Article from "./pages/PragueLetnaNovember2026Article";
+import BenImanaArticle from "./pages/BenImanaArticle";
 import OceNasArticle from "./pages/OceNasArticle";
 import InkDannyBoyleArticle from "./pages/InkDannyBoyleArticle";
 import FjordMungiuArticle from "./pages/FjordMungiuArticle";
@@ -434,6 +435,7 @@ function Router() {
         <Route path="/geopolitika/amerika-pred-preokretom-demokrate-predstavnicki-dom" component={AmerikaPredPreokretomArticle} />
         <Route path="/" component={NewTalasExperience} />
         <Route path="/obavestajni-izvori/anatomija-digitalnog-kriminala-akira" component={AkiraDistopijaArticle} />
+        <Route path="/kultura/od-kana-do-oskara-ben-imana" component={BenImanaArticle} />
         <Route path="/kultura/leonid-sejka-potraga-za-izgubljenom-celinom" component={LeonidSejkaArticle} />
         <Route path="/geopolitika/g20-svet-izmedju-saradnje-i-suparnistva" component={G20MajamiArticle} />
         <Route path="/srbija/vilson-upozorio-na-beloruski-scenario-svet-ce-pratiti-izbore-u-srbiji" component={WilsonCrtaElectionArticle} />
