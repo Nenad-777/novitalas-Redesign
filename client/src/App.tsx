@@ -67,6 +67,7 @@ import { ThemeProvider } from "./contexts/ThemeContext";
 import GardijanStudentskiPokretArticle from "./pages/GardijanStudentskiPokretArticle";
 import MedjunarodniPosmatraciArticle from "./pages/MedjunarodniPosmatraciArticle";
 import ShakespeareMarloweArticle from "./pages/ShakespeareMarloweArticle";
+import LondonAnonimnostArticle from "./pages/LondonAnonimnostArticle";
 import AkiraDistopijaArticle from "./pages/AkiraDistopijaArticle";
 import LeonidSejkaArticle from "./pages/LeonidSejkaArticle";
 import G20MajamiArticle from "./pages/G20MajamiArticle";
@@ -434,6 +435,7 @@ function Router() {
         <Route path="/izdanja/:month" component={NewTalasExperience} />
         <Route path="/geopolitika/amerika-pred-preokretom-demokrate-predstavnicki-dom" component={AmerikaPredPreokretomArticle} />
         <Route path="/" component={NewTalasExperience} />
+        <Route path="/obavestajni-izvori/london-kraj-anonimnosti-na-ulicama" component={LondonAnonimnostArticle} />
         <Route path="/obavestajni-izvori/anatomija-digitalnog-kriminala-akira" component={AkiraDistopijaArticle} />
         <Route path="/kultura/od-kana-do-oskara-ben-imana" component={BenImanaArticle} />
         <Route path="/kultura/leonid-sejka-potraga-za-izgubljenom-celinom" component={LeonidSejkaArticle} />
