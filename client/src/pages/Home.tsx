@@ -8,7 +8,7 @@ import Footer from "@/components/Footer";
 import { useTheme } from "@/contexts/ThemeContext";
 import { HOME_ARTICLES } from "./homeArticles";
 
-export const HERO_ARTICLE = {"href":"/obavestajni-izvori/nemacka-nova-ovlascenja-tajnih-sluzbi","title":"Nemačke tajne službe dobijaju pravo da intervenišu","imageSrc":"/news/nemacka-obavestajne-sluzbe.jpg","imageAlt":"Monumentalna ljudska senka pruža se preko kamenog platoa prema Brandenburškoj kapiji u Berlinu.","category":"OBAVEŠTAJNI IZVORI","description":"Reforma obaveštajnog zakonodavstva dopušta službama da u izuzetnim okolnostima same spreče napad i otvara pitanje granica njihovih ovlašćenja."};
+export const HERO_ARTICLE = {"href":"/geopolitika/tramp-preti-seulu-povlacenjem-vojske","title":"Tramp preti Seulu povlačenjem američke vojske","imageSrc":"/news/koreja-saveznistvo-na-niti.jpg","imageAlt":"Tamna silueta Korejskog poluostrva iznad jedne zategnute crvene niti.","category":"GEOPOLITIKA","description":"Predsednik SAD povezao je troškove vojnog prisustva u Južnoj Koreji s trgovinskim pregovorima, dok za 2027. najavljuje mogućnost susreta s Kim Džong Unom."};
 export const PREVIOUS_HERO_ARTICLE = {"href":"/kultura/od-kana-do-oskara-ben-imana","title":"Od Kana do Oskara: Ruandski film o nasleđu ćutanja","imageSrc":"/news/ben-imana.jpg","imageAlt":"Dve prazne drvene stolice kraj otvorenih vrata kroz koja se vide brda. Ilustracija: Novi Talas / AI.","category":"KULTURA","description":"Posle Zlatne kamere u Kanu, debitantsko ostvarenje Marie-Clémentine Dusabejambo „Ben’Imana“ ušlo je u uži izbor za Oskara. Priča o životu posle genocida nad Tutsijima prerasta u intimnu studiju o granicama ljudskog praštanja."};
 
 const ARTICLES = HOME_ARTICLES;
