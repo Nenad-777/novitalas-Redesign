@@ -44,6 +44,7 @@ import {
 
 const SITE_BASE = "https://novitalas.org";
 const EVENING_IMAGE_DIMENSIONS: Record<string, readonly [number, number]> = {
+  "https://novitalas.org/news/nemacka-obavestajne-sluzbe.jpg": [1920, 1080],
   "https://novitalas.org/news/grad-koji-prepoznaje-svako-lice.jpg": [1920, 1080],
   "https://novitalas.org/news/baric-eksplozija.jpg": [1920, 1080],
   "https://novitalas.org/news/akira-digitalni-kriminal.jpg": [1920, 1080],
@@ -62,6 +63,7 @@ const EVENING_IMAGE_DIMENSIONS: Record<string, readonly [number, number]> = {
   "https://novitalas.org/news/benu-nasa.jpg": [1920, 1440],
 };
 const ORIGINAL_ILLUSTRATION_ALTS = [
+  ["https://novitalas.org/news/nemacka-obavestajne-sluzbe.jpg","Monumentalna ljudska senka pruža se preko kamenog platoa prema Brandenburškoj kapiji u Berlinu."],
   ["https://novitalas.org/news/grad-koji-prepoznaje-svako-lice.jpg","Na crno-beloj ilustraciji londonske ulice tanki tamnocrveni kvadrat izdvaja jedno lice u gomili."],
   ["https://novitalas.org/news/baric-eksplozija.jpg","Grafička ilustracija velikog crnog oblaka eksplozije na crvenoj podlozi."],
   ["https://novitalas.org/news/akira-digitalni-kriminal.jpg","Mreža tankih crnih linija i čvorišta sa dva tamnocrvena kraja u središtu."],
