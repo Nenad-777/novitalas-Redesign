@@ -44,6 +44,7 @@ import {
 
 const SITE_BASE = "https://novitalas.org";
 const EVENING_IMAGE_DIMENSIONS: Record<string, readonly [number, number]> = {
+  "https://novitalas.org/news/evropa-novi-bezbednosni-poredak.jpg": [1920, 1080],
   "https://novitalas.org/news/koreja-saveznistvo-na-niti.jpg": [1920, 1080],
   "https://novitalas.org/news/nemacka-obavestajne-sluzbe.jpg": [1920, 1080],
   "https://novitalas.org/news/grad-koji-prepoznaje-svako-lice.jpg": [1920, 1080],
@@ -64,6 +65,7 @@ const EVENING_IMAGE_DIMENSIONS: Record<string, readonly [number, number]> = {
   "https://novitalas.org/news/benu-nasa.jpg": [1920, 1440],
 };
 const ORIGINAL_ILLUSTRATION_ALTS = [
+  ["https://novitalas.org/news/evropa-novi-bezbednosni-poredak.jpg","Stilizovana mapa Evrope u obliku pregovaračkog stola preko kojeg se pružaju tri ljudske senke."],
   ["https://novitalas.org/news/koreja-saveznistvo-na-niti.jpg","Tamna silueta Korejskog poluostrva iznad jedne zategnute crvene niti."],
   ["https://novitalas.org/news/nemacka-obavestajne-sluzbe.jpg","Monumentalna ljudska senka pruža se preko kamenog platoa prema Brandenburškoj kapiji u Berlinu."],
   ["https://novitalas.org/news/grad-koji-prepoznaje-svako-lice.jpg","Na crno-beloj ilustraciji londonske ulice tanki tamnocrveni kvadrat izdvaja jedno lice u gomili."],
