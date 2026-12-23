@@ -36,6 +36,7 @@ import path from "node:path";
 import { fileURLToPath } from "node:url";
 
 import { seoData } from "../shared/seo.js";
+import { editorialSrcSet, EDITORIAL_SIZES } from "../shared/editorialImages.js";
 import {
   articleMeta,
   buildSEOFromArticleMeta,
@@ -383,6 +384,28 @@ async function main() {
   }
 
   console.log(`\n✅ Done — ${routes.length} SEO pages written to dist/public/`);
+
+  // Only the actual homepage preloads its current hero. The article templates
+  // above are intentionally generated from the original HTML without that hint.
+  const heroDeclaration = fs.readFileSync(path.resolve(__dirname, "../client/src/pages/Home.tsx"), "utf-8")
+    .match(/^export const HERO_ARTICLE = (.+);$/m);
+  if (heroDeclaration) {
+    try {
+      const hero = JSON.parse(heroDeclaration[1]) as { href: string; imageSrc: string };
+      const previews = JSON.parse(fs.readFileSync(path.resolve(__dirname, "../shared/youtubePreviews.json"), "utf-8"));
+      const srcset = editorialSrcSet(hero.imageSrc);
+      if (srcset && !previews[hero.href]) {
+        // The path guard also covers routes served through the SPA fallback.
+        // No fallback href: older browsers that do not support responsive
+        // preload simply honor the hero's fetchPriority, without two downloads.
+        const hint = '<script>if(location.pathname==="/"){var l=document.createElement("link");if("imageSrcset" in l){l.rel="preload";l.as="image";l.setAttribute("imagesrcset",'+JSON.stringify(srcset)+');l.setAttribute("imagesizes",'+JSON.stringify(EDITORIAL_SIZES.hero)+');l.setAttribute("fetchpriority","high");document.head.appendChild(l)}}</script>';
+        const rootHtml = fs.readFileSync(indexHtmlPath, "utf-8");
+        fs.writeFileSync(indexHtmlPath, rootHtml.replace("<head>", "<head>\n    " + hint), "utf-8");
+      }
+    } catch (error) {
+      console.warn("Homepage image preload skipped; the hero remains eager.", error);
+    }
+  }
 
   // Generate the dynamic sitemap covering all known article routes.
   generateSitemap(distPublicPath, mergedSeoData);

@@ -1,4 +1,5 @@
 import { TrailerMedia } from "../components/TrailerPreview";
+import { EditorialImage } from "../components/EditorialImage";
 import { useEffect, useMemo, useRef, useState, type ReactNode, type FormEvent } from "react";
 import { ArrowLeft, ArrowRight, ArrowUpRight, Search, X } from "lucide-react";
 import { articleSearchIndex, searchArticles, type SearchArticle } from "../../../shared/articleSearch";
@@ -93,7 +94,7 @@ function FocusCarousel({children,title,eyebrow,actionHref,actionText="Pogledaj s
 function IssueCover({issue}:{issue:Issue}){
   return <a className="nx-issue" href={"/izdanja/"+issue.id} aria-label={"Otvori izdanje "+issue.name+" 2026"}>
     <div className={"nx-issue-art "+(!issue.cover?"nx-issue-unverified":"")+(issue.id==="2026-09"?" nx-issue-art-september":"")}>
-      {issue.cover?.imageSrc&&<img src={issue.cover.imageSrc} alt="" loading="lazy"/>}
+      {issue.cover?.imageSrc&&<EditorialImage src={issue.cover.imageSrc} alt="" kind="cover"/>}
       <div className="nx-issue-shade"/>
       <div className="nx-issue-brand">NOVI <span>TALAS</span></div>
       <div className="nx-issue-title"><small>MESEČNO IZDANJE</small><strong>{issue.name}</strong><span>2026</span></div>
@@ -108,7 +109,7 @@ function StoryCard({article}:{article:Article}){
   const [imageFailed,setImageFailed]=useState(false);
   const hasImage=Boolean(article.imageSrc)&&!imageFailed;
   return <article className="nx-story-card">
-    <TrailerMedia path={article.href} className="nx-story-photo"><a href={article.href} className={"nx-story-photo"+(!hasImage?" nx-story-typographic":"")}>{hasImage?<img src={storyPhotoSrc(article.imageSrc)} alt={article.imageAlt||article.title} style={fullPressPhoto(article.imageSrc) ? fullPressPhotoStyle : undefined} loading="lazy" onError={()=>setImageFailed(true)}/>:<span className="nx-story-placeholder"><strong>NOVI TALAS</strong><small>{sectionLabel(article)}</small></span>}</a></TrailerMedia>
+    <TrailerMedia path={article.href} className="nx-story-photo"><a href={article.href} className={"nx-story-photo"+(!hasImage?" nx-story-typographic":"")}>{hasImage?<EditorialImage src={storyPhotoSrc(article.imageSrc)} alt={article.imageAlt||article.title} style={fullPressPhoto(article.imageSrc) ? fullPressPhotoStyle : undefined} onError={()=>setImageFailed(true)}/>:<span className="nx-story-placeholder"><strong>NOVI TALAS</strong><small>{sectionLabel(article)}</small></span>}</a></TrailerMedia>
     <div className="nx-story-text"><LabelLink href={sectionHref(article)}>{sectionLabel(article)}</LabelLink><h3><a href={article.href}>{article.title}</a></h3><p>{article.description}</p></div>
   </article>;
 }
@@ -117,19 +118,19 @@ function DeskBrief({article,index}:{article:Article;index:number}){
   return <article className="nx-desk-story">
     <span className="nx-desk-number" aria-hidden="true">{String(index+1).padStart(2,"0")}</span>
     <div className="nx-desk-copy"><LabelLink href={sectionHref(article)}>{sectionLabel(article)}</LabelLink><h3><a href={article.href}>{article.title}</a></h3></div>
-    {article.imageSrc&&<a className="nx-desk-thumb" href={article.href} tabIndex={-1} aria-hidden="true"><img src={storyPhotoSrc(article.imageSrc)} alt="" style={fullPressPhoto(article.imageSrc) ? fullPressPhotoStyle : undefined} loading="lazy"/></a>}
+    {article.imageSrc&&<a className="nx-desk-thumb" href={article.href} tabIndex={-1} aria-hidden="true"><EditorialImage src={storyPhotoSrc(article.imageSrc)} alt="" kind="thumb" style={fullPressPhoto(article.imageSrc) ? fullPressPhotoStyle : undefined}/></a>}
   </article>;
 }
 function IssueTeaser({issue}:{issue:Issue}){
   return <a className={"nx-issue-teaser"+(issue.id==="2026-09"?" nx-issue-teaser-september":"")} href={"/izdanja/"+issue.id} aria-label={"Otvori izdanje "+issue.name+" 2026"}>
-    <span className="nx-issue-teaser-art">{issue.cover?.imageSrc?<img src={issue.cover.imageSrc} alt="" loading="lazy"/>:<span aria-hidden="true">NT</span>}</span>
+    <span className="nx-issue-teaser-art">{issue.cover?.imageSrc?<EditorialImage src={issue.cover.imageSrc} alt="" kind="thumb"/>:<span aria-hidden="true">NT</span>}</span>
     <span className="nx-issue-teaser-info"><small>IZDANJE / 2026.</small><strong>{issue.name}</strong><span>{formatStoryCount(issue.articles.length)}</span></span>
     <ArrowUpRight size={17} aria-hidden="true"/>
   </a>;
 }
 function SectionLead({article}:{article:Article}){
   return <article className="nx-section-lead-story">
-    <TrailerMedia path={article.href} className="nx-section-lead-image"><a href={article.href} className="nx-section-lead-image">{article.imageSrc?<img src={storyPhotoSrc(article.imageSrc)} alt={article.imageAlt||article.title} style={fullPressPhoto(article.imageSrc) ? fullPressPhotoStyle : undefined} loading="lazy"/>:<span className="nx-section-lead-placeholder">NOVI TALAS</span>}</a></TrailerMedia>
+    <TrailerMedia path={article.href} className="nx-section-lead-image"><a href={article.href} className="nx-section-lead-image">{article.imageSrc?<EditorialImage src={storyPhotoSrc(article.imageSrc)} alt={article.imageAlt||article.title} kind="lead" style={fullPressPhoto(article.imageSrc) ? fullPressPhotoStyle : undefined}/>:<span className="nx-section-lead-placeholder">NOVI TALAS</span>}</a></TrailerMedia>
     <div className="nx-section-lead-copy"><span className="nx-eyebrow">NAJNOVIJE U RUBRICI</span><h2><a href={article.href}>{article.title}</a></h2><p>{article.description}</p><a className="nx-section-lead-open" href={article.href}>Pročitaj vest <ArrowUpRight size={16} aria-hidden="true"/></a></div>
   </article>;
 }
@@ -144,7 +145,7 @@ function Home(){
     <div className="nx-intro"><span className="nx-eyebrow">NASLOVNA</span><span className="nx-desktop-editorial-note">Glavna priča · Najnovije · Izdanja</span></div>
     <div className="nx-desktop-opening">
       <section className="nx-hero">
-        <TrailerMedia path={HERO.href} className="nx-hero-photo"><a href={HERO.href} className="nx-hero-photo" style={{aspectRatio:"auto",height:"auto",alignSelf:"stretch",minHeight:0,background:"transparent"}}><img src={HERO.image} alt={HERO.imageAlt} style={{position:"static",height:"auto",objectFit:"contain"}} /></a></TrailerMedia>
+        <TrailerMedia path={HERO.href} className="nx-hero-photo"><a href={HERO.href} className="nx-hero-photo" style={{aspectRatio:"auto",height:"auto",alignSelf:"stretch",minHeight:0,background:"transparent"}}><EditorialImage src={HERO.image} alt={HERO.imageAlt} kind="hero" style={{position:"static",height:"auto",objectFit:"contain"}} /></a></TrailerMedia>
         <div className="nx-hero-copy"><LabelLink href={HERO.categoryHref}>{HERO.category}</LabelLink><h1><a href={HERO.href}>{HERO.title}</a></h1><p>{HERO.deck}</p><a className="nx-read" href={HERO.href}><span><ArrowRight size={21}/></span> Pročitaj priču</a></div>
       </section>
       <aside className="nx-front-desk" aria-label="Još sa naslovne strane">
@@ -241,7 +242,7 @@ function Edition({id}:{id:string}){
   return <main className="nx-main nx-edition">
     <a className="nx-back" href="/izdanja"><ArrowLeft size={17}/> Sva izdanja</a>
     <div className="nx-edition-heading"><span className="nx-eyebrow">MESEČNO IZDANJE · 2026.</span><h1>{issue.name}</h1><p>{issue.articles.length?formatStoryCount(issue.articles.length):"Izdanje u pripremi."}</p></div>
-    {issue.cover&&<div className="nx-edition-lead"><a href={issue.cover.href}><img src={issue.cover.imageSrc} alt={issue.cover.imageAlt||issue.cover.title}/></a><span><LabelLink href={sectionHref(issue.cover)}>{sectionLabel(issue.cover)}</LabelLink><h2><a href={issue.cover.href}>{issue.cover.title}</a></h2><a href={issue.cover.href} className="nx-edition-open">Pročitaj <ArrowUpRight size={18}/></a></span></div>}
+    {issue.cover&&<div className="nx-edition-lead"><a href={issue.cover.href}><EditorialImage src={issue.cover.imageSrc} alt={issue.cover.imageAlt||issue.cover.title} kind="lead"/></a><span><LabelLink href={sectionHref(issue.cover)}>{sectionLabel(issue.cover)}</LabelLink><h2><a href={issue.cover.href}>{issue.cover.title}</a></h2><a href={issue.cover.href} className="nx-edition-open">Pročitaj <ArrowUpRight size={18}/></a></span></div>}
     {sections.map(s=><FocusCarousel key={s.slug} title={s.title} actionHref={"/"+s.slug}>{s.articles.map(a=><StoryCard key={a.href} article={a}/>)}</FocusCarousel>)}
     {!issue.articles.length&&<div className="nx-empty">Izdanje je u pripremi.</div>}
   </main>;
