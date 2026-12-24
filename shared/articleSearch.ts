@@ -63,7 +63,7 @@ export const articleSearchIndex: SearchArticle[] = Array.from(
         title: article.title,
         description: article.description,
         imageSrc: article.imageSrc,
-        imageAlt: article.title,
+        imageAlt: article.imageAlt ?? article.title,
         publishedAt: article.datePublished,
         keywords: article.keywords,
       },

@@ -25,6 +25,7 @@ export interface ArticleStaticMeta {
   seoTitle?: string;
   description: string;
   imageSrc: string;
+  imageAlt?: string;
   datePublished?: string;
   author?: string;
   section?: string;
@@ -98,6 +99,7 @@ export function buildJsonLd(meta: {
 }
 
 export const articleMeta: ArticleStaticMeta[] = [
+  {"path":"/kultura/u-svetu-u-kojem-je-aristotel-poducavao-aleksandra","title":"U svetu u kojem je Aristotel podučavao Aleksandra","seoTitle":"U svetu u kojem je Aristotel podučavao Aleksandra","description":"Arheolozi su u antičkoj Miezi otkrili monumentalni mozaik iz četvrtog veka pre nove ere, na lokalitetu povezanom sa Aristotelom i Aleksandrom Makedonskim.","imageSrc":"/news/aristotel-aleksandar-mieza.webp","imageAlt":"Rimska staklena kameja plave boje sa portretom Aleksandra Makedonskog u lavljoj koži.","datePublished":"2026-12-24","author":"Novi Talas","section":"Kultura","keywords":"Aristotel, Aleksandar Makedonski, Mieza, Filip II, antička Makedonija, mozaik, arheologija"},
   {"path":"/kultura/od-kana-do-oskara-ben-imana","title":"Od Kana do Oskara: Ruandski film o nasleđu ćutanja","seoTitle":"Od Kana do Oskara: Ruandski film o nasleđu ćutanja | Novi Talas","description":"Posle Zlatne kamere u Kanu, debitantsko ostvarenje Marie-Clémentine Dusabejambo „Ben’Imana“ ušlo je u uži izbor za Oskara. Priča o životu posle genocida nad Tutsijima prerasta u intimnu studiju o granicama ljudskog praštanja.","imageSrc":"/news/ben-imana.jpg","datePublished":"2026-12-16","author":"Novi Talas","section":"Kultura","keywords":"Ben’Imana, Marie-Clémentine Dusabejambo, Ruanda, Zlatna kamera, Oskar, Kan"},
   {"path":"/geopolitika/vasington-novi-bezbednosni-poredak-evrope","title":"Vašington traži novi bezbednosni poredak Evrope","seoTitle":"Vašington traži novi bezbednosni poredak Evrope | Novi Talas","description":"Vašington povezuje bezbednosne garancije Ukrajini sa širim dogovorom o budućim odnosima Evrope i Rusije.","imageSrc":"/news/evropa-novi-bezbednosni-poredak.jpg","datePublished":"2026-12-22","author":"Novi Talas","section":"Geopolitika","keywords":"evropska bezbednost, Ukrajina, Rusija, SAD, NATO, Džared Kušner, geopolitika"},
   {"path":"/geopolitika/tramp-preti-seulu-povlacenjem-vojske","title":"Tramp preti Seulu povlačenjem američke vojske","seoTitle":"Tramp preti Seulu povlačenjem američke vojske | Novi Talas","description":"Predsednik SAD povezao je troškove vojnog prisustva u Južnoj Koreji s trgovinskim pregovorima, dok za 2027. najavljuje mogućnost susreta s Kim Džong Unom.","imageSrc":"/news/koreja-saveznistvo-na-niti.jpg","datePublished":"2026-12-19","author":"Novi Talas","section":"Geopolitika","keywords":"Južna Koreja, Sjedinjene Države, Donald Tramp, Kim Džong Un, Seul"},

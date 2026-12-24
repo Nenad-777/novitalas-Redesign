@@ -70,6 +70,7 @@ import ShakespeareMarloweArticle from "./pages/ShakespeareMarloweArticle";
 import LondonAnonimnostArticle from "./pages/LondonAnonimnostArticle";
 import NemackaObavestajneSluzbeArticle from "./pages/NemackaObavestajneSluzbeArticle";
 import KorejaSavezArticle from "./pages/KorejaSavezArticle";
+import MiezaAristotelArticle from "./pages/MiezaAristotelArticle";
 import EvropaBezbednosniPoredakArticle from "./pages/EvropaBezbednosniPoredakArticle";
 import AkiraDistopijaArticle from "./pages/AkiraDistopijaArticle";
 import LeonidSejkaArticle from "./pages/LeonidSejkaArticle";
@@ -438,6 +439,7 @@ function Router() {
         <Route path="/izdanja/:month" component={NewTalasExperience} />
         <Route path="/geopolitika/amerika-pred-preokretom-demokrate-predstavnicki-dom" component={AmerikaPredPreokretomArticle} />
         <Route path="/" component={NewTalasExperience} />
+        <Route path="/kultura/u-svetu-u-kojem-je-aristotel-poducavao-aleksandra" component={MiezaAristotelArticle} />
         <Route path="/geopolitika/vasington-novi-bezbednosni-poredak-evrope" component={EvropaBezbednosniPoredakArticle} />
         <Route path="/geopolitika/tramp-preti-seulu-povlacenjem-vojske" component={KorejaSavezArticle} />
         <Route path="/obavestajni-izvori/nemacka-nova-ovlascenja-tajnih-sluzbi" component={NemackaObavestajneSluzbeArticle} />
