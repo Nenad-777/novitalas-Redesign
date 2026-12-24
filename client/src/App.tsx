@@ -70,6 +70,7 @@ import ShakespeareMarloweArticle from "./pages/ShakespeareMarloweArticle";
 import LondonAnonimnostArticle from "./pages/LondonAnonimnostArticle";
 import NemackaObavestajneSluzbeArticle from "./pages/NemackaObavestajneSluzbeArticle";
 import KorejaSavezArticle from "./pages/KorejaSavezArticle";
+import CiklonSobovaArticle from "./pages/CiklonSobovaArticle";
 import CatherinePollardArticle from "./pages/CatherinePollardArticle";
 import MiezaAristotelArticle from "./pages/MiezaAristotelArticle";
 import EvropaBezbednosniPoredakArticle from "./pages/EvropaBezbednosniPoredakArticle";
@@ -429,6 +430,7 @@ function Router() {
         <Route path="/geopolitika/putin-ponudio-obnovu-odnosa-sa-evropom" component={PutinEvropaArticle} />
         <Route path="/kultura/pompeja-posle-2000-godina-otkriva-tajnu-jednog-doma" component={PompejaArticle} />
         <Route path="/nasa-planeta/iza-plutona-otkriven-novi-svet" component={Ed138Article} />
+        <Route path="/nasa-planeta/ciklon-sobova" component={CiklonSobovaArticle} />
         <Route path="/nasa-planeta" component={NewTalasExperience} />
         <Route path="/kultura/klara-i-sunce-premijera-film-po-romanu-nobelovca-kazua-isigura" component={KlaraISuncePremijeraArticle} />
         <Route path="/geopolitika/francuska-se-suocava-sa-velikom-drustvenom-i-politickom-krizom" component={FranceSocialCrisisArticle} />

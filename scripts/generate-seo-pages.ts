@@ -45,6 +45,7 @@ import {
 
 const SITE_BASE = "https://novitalas.org";
 const EVENING_IMAGE_DIMENSIONS: Record<string, readonly [number, number]> = {
+  "https://novitalas.org/news/ciklon-sobova.jpg": [1672, 941],
   "https://novitalas.org/news/catherine-pollard.jpg": [1920, 1080],
   "https://novitalas.org/news/aristotel-aleksandar-mieza.webp": [1920, 1080],
   "https://novitalas.org/news/evropa-novi-bezbednosni-poredak.jpg": [1920, 1080],
@@ -68,6 +69,7 @@ const EVENING_IMAGE_DIMENSIONS: Record<string, readonly [number, number]> = {
   "https://novitalas.org/news/benu-nasa.jpg": [1920, 1440],
 };
 const ORIGINAL_ILLUSTRATION_ALTS = [
+  ["https://novitalas.org/news/ciklon-sobova.jpg","Umetnička rekonstrukcija stada sobova koje se kreće u kružnoj formaciji u snežnom arktičkom pejzažu."],
   ["https://novitalas.org/news/catherine-pollard.jpg","Ketrin Polard, diplomatkinja iz Gvajane i dugogodišnja zvaničnica Ujedinjenih nacija."],
   ["https://novitalas.org/news/aristotel-aleksandar-mieza.webp","Rimska staklena kameja plave boje sa portretom Aleksandra Makedonskog u lavljoj koži."],
   ["https://novitalas.org/news/evropa-novi-bezbednosni-poredak.jpg","Stilizovana mapa Evrope u obliku pregovaračkog stola preko kojeg se pružaju tri ljudske senke."],
