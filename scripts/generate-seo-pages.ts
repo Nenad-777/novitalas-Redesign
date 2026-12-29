@@ -45,6 +45,7 @@ import {
 
 const SITE_BASE = "https://novitalas.org";
 const EVENING_IMAGE_DIMENSIONS: Record<string, readonly [number, number]> = {
+  "https://novitalas.org/news/kuba-medjunarodno-pravo-reakcije-sveta.webp": [1920, 1080],
   "https://novitalas.org/news/sad-vojni-napad-na-kubu.webp": [1672, 941],
   "https://novitalas.org/news/kuba-americki-brod.jpg": [1920, 1371],
   "https://novitalas.org/news/srbija-novi-ekonomski-model.jpg": [1920, 1080],
@@ -72,6 +73,7 @@ const EVENING_IMAGE_DIMENSIONS: Record<string, readonly [number, number]> = {
   "https://novitalas.org/news/benu-nasa.jpg": [1920, 1440],
 };
 const ORIGINAL_ILLUSTRATION_ALTS = [
+  ["https://novitalas.org/news/kuba-medjunarodno-pravo-reakcije-sveta.webp","Sala Saveta bezbednosti Ujedinjenih nacija u Njujorku, 6. septembra 2024. godine, arhivska fotografija."],
   ["https://novitalas.org/news/sad-vojni-napad-na-kubu.webp","Crveno-crna grafička ilustracija aviona iznad obale Havane."],
   ["https://novitalas.org/news/kuba-americki-brod.jpg","Američki vojni brod USS Hershel „Woody“ Williams na Atlantiku 17. oktobra 2020. godine, arhivska fotografija."],
   ["https://novitalas.org/news/srbija-novi-ekonomski-model.jpg","Otvorena knjiga iz čijih stranica izrastaju krovovi fabričkih hala."],

@@ -70,6 +70,7 @@ import ShakespeareMarloweArticle from "./pages/ShakespeareMarloweArticle";
 import LondonAnonimnostArticle from "./pages/LondonAnonimnostArticle";
 import NemackaObavestajneSluzbeArticle from "./pages/NemackaObavestajneSluzbeArticle";
 import KorejaSavezArticle from "./pages/KorejaSavezArticle";
+import SvetReagujeNaNapadNaKubuArticle from "./pages/SvetReagujeNaNapadNaKubuArticle";
 import SadVojniNapadNaKubuArticle from "./pages/SadVojniNapadNaKubuArticle";
 import KubaVojnaKrizaArticle from "./pages/KubaVojnaKrizaArticle";
 import SrbijaNoviEkonomskiModelArticle from "./pages/SrbijaNoviEkonomskiModelArticle";
@@ -433,6 +434,7 @@ function Router() {
         <Route path="/geopolitika/putin-ponudio-obnovu-odnosa-sa-evropom" component={PutinEvropaArticle} />
         <Route path="/kultura/pompeja-posle-2000-godina-otkriva-tajnu-jednog-doma" component={PompejaArticle} />
         <Route path="/nasa-planeta/iza-plutona-otkriven-novi-svet" component={Ed138Article} />
+        <Route path="/geopolitika/svet-reaguje-na-napad-na-kubu" component={SvetReagujeNaNapadNaKubuArticle} />
         <Route path="/geopolitika/sad-vojni-napad-na-kubu" component={SadVojniNapadNaKubuArticle} />
         <Route path="/geopolitika/kuba-pred-novom-vojnom-krizom" component={KubaVojnaKrizaArticle} />
         <Route path="/srbija/srbija-novi-ekonomski-model" component={SrbijaNoviEkonomskiModelArticle} />
