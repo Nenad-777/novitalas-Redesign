@@ -11,7 +11,7 @@ export default function SadVojniNapadNaKubuArticle() {
       deckBeforeImage
       authorLabel="Novi Talas"
       imageSrc="/news/sad-vojni-napad-na-kubu.webp"
-      imageAlt="Konceptualna urednička ilustracija Havane noću, sa udaljenim siluetama aviona i prigušenim svetlom nad lukom."
+      imageAlt="Crveno-crna grafička ilustracija aviona iznad obale Havane."
       imageCredit="AI generisana urednička ilustracija — Novi talas. Ne predstavlja autentičan snimak napada."
       imageHeightClass="h-auto"
       imageObjectFit="contain"

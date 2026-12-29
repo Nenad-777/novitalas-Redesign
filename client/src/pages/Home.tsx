@@ -8,7 +8,7 @@ import Footer from "@/components/Footer";
 import { useTheme } from "@/contexts/ThemeContext";
 import { HOME_ARTICLES } from "./homeArticles";
 
-export const HERO_ARTICLE = {"href":"/geopolitika/sad-vojni-napad-na-kubu","title":"SAD izvršile direktan vojni napad na Kubu","imageSrc":"/news/sad-vojni-napad-na-kubu.webp","imageAlt":"Konceptualna urednička ilustracija Havane noću, sa udaljenim siluetama aviona i prigušenim svetlom nad lukom.","category":"GEOPOLITIKA","description":"Američko bombardovanje Havane otvorilo je novu međunarodnu krizu. Ujedinjene nacije pozvale su na obustavu neprijateljstava, poštovanje međunarodnog prava i sprečavanje dalje vojne eskalacije."};
+export const HERO_ARTICLE = {"href":"/geopolitika/sad-vojni-napad-na-kubu","title":"SAD izvršile direktan vojni napad na Kubu","imageSrc":"/news/sad-vojni-napad-na-kubu.webp","imageAlt":"Crveno-crna grafička ilustracija aviona iznad obale Havane.","category":"GEOPOLITIKA","description":"Američko bombardovanje Havane otvorilo je novu međunarodnu krizu. Ujedinjene nacije pozvale su na obustavu neprijateljstava, poštovanje međunarodnog prava i sprečavanje dalje vojne eskalacije."};
 export const PREVIOUS_HERO_ARTICLE = {"href":"/geopolitika/kuba-pred-novom-vojnom-krizom","title":"Kuba pred novom vojnom krizom","imageSrc":"/news/kuba-americki-brod.jpg","imageAlt":"Američki vojni brod USS Hershel „Woody“ Williams na Atlantiku 17. oktobra 2020. godine, arhivska fotografija.","category":"GEOPOLITIKA","description":"Američki ratni brod snimljen je nadomak kubanske obale, dok Pentagon, prema izveštajima američkih medija, razmatra mogućnost vojne operacije."};
 
 const ARTICLES = HOME_ARTICLES;
