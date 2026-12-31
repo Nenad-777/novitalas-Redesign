@@ -18,6 +18,7 @@ type NasaPlanetaArticle = {
 };
 
 const ARTICLES: NasaPlanetaArticle[] = [
+  {"href":"/nasa-planeta/2027-godina-gubitka-kontrole-nad-ai","img":"/news/ai-2027-gubitak-kontrole.jpg","alt":"Futuristička sfera veštačke inteligencije širi svetlosnu mrežu izvan prozirnog okvira, dok je posmatra usamljena ljudska figura.","title":"2027: Godina u kojoj bi čovek mogao izgubiti kontrolu nad veštačkom inteligencijom","description":"Direktor Microsoft AI upozorava na mogućnost ozbiljnog incidenta sa autonomnim sistemima, dok istovremeno predviđa izuzetne naučne i medicinske proboje.","imageCredit":"Ilustracija: Novi Talas / AI."},
   {"href":"/nasa-planeta/umetnost-iz-ledenog-doba-ptice-hohle-fels","img":"/news/ice-age-birds.jpg","alt":"Dve ptičje figurine od mamutove kljove iz pećine Hohle Fels na crnoj pozadini","title":"Umetnost iz ledenog doba: Čudesno otkriće staro 40.000 godina","description":"Dve minijaturne skulpture ptica od mamutove kljove, pronađene u nemačkoj pećini, otkrivaju fascinantne detalje o umetničkom stvaralaštvu praistorijskog čoveka.","imageCredit":"Foto: © Universität Tübingen – Ralf Ehmann / Grafik: urmu"},
   {
     href: "/nasa-planeta/najstariji-brodolom-kekova-turska-4700-godina",
