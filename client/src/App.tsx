@@ -76,6 +76,7 @@ import SadVojniNapadNaKubuArticle from "./pages/SadVojniNapadNaKubuArticle";
 import KubaVojnaKrizaArticle from "./pages/KubaVojnaKrizaArticle";
 import SrbijaNoviEkonomskiModelArticle from "./pages/SrbijaNoviEkonomskiModelArticle";
 import Ai2027GubitakKontroleArticle from "./pages/Ai2027GubitakKontroleArticle";
+import SrbijaRuskiGas2027Article from "./pages/SrbijaRuskiGas2027Article";
 import CiklonSobovaArticle from "./pages/CiklonSobovaArticle";
 import CatherinePollardArticle from "./pages/CatherinePollardArticle";
 import MiezaAristotelArticle from "./pages/MiezaAristotelArticle";
@@ -442,6 +443,7 @@ function Router() {
         <Route path="/geopolitika/kuba-pred-novom-vojnom-krizom" component={KubaVojnaKrizaArticle} />
         <Route path="/srbija/srbija-novi-ekonomski-model" component={SrbijaNoviEkonomskiModelArticle} />
         <Route path="/nasa-planeta/2027-godina-gubitka-kontrole-nad-ai" component={Ai2027GubitakKontroleArticle} />
+        <Route path="/srbija/evropa-se-odrice-ruskog-gasa-gde-je-srbija" component={SrbijaRuskiGas2027Article} />
         <Route path="/nasa-planeta/ciklon-sobova" component={CiklonSobovaArticle} />
         <Route path="/nasa-planeta" component={NewTalasExperience} />
         <Route path="/kultura/klara-i-sunce-premijera-film-po-romanu-nobelovca-kazua-isigura" component={KlaraISuncePremijeraArticle} />
